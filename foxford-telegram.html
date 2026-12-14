@@ -1,0 +1,1350 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' https://telegram.org; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4f7fc"><title>Фоксфорд · Тестовая диагностика</title>
+<style>*{box-sizing:border-box}
+:root{--blue:#245fff;--ink:#172644;--sub:#60708c;--line:#e4eaf4;--back:#f3f7fd;--top:max(env(safe-area-inset-top),calc(var(--tg-safe-area-inset-top,0px) + var(--tg-content-safe-area-inset-top,0px)));--bottom:max(env(safe-area-inset-bottom),var(--tg-safe-area-inset-bottom,0px),var(--tg-content-safe-area-inset-bottom,0px));color-scheme:light;font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--back);-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%}
+body{margin:0}button,input{font:inherit;color:inherit}button{cursor:pointer;appearance:none;border:0;background:none;font-weight:600;display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:0;transition:background .16s,box-shadow .16s,transform .15s,border-color .16s;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button:active:not(:disabled){transform:scale(.976)}
+button:disabled{opacity:.48;cursor:default}
+button:focus-visible,summary:focus-visible,input:focus-visible,g:focus-visible{outline:3px solid #90abfa;outline-offset:3px}
+svg{display:block;flex-shrink:0}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.13;letter-spacing:-.037em;font-weight:750}
+h1{font-size:clamp(29px,3.3vw,39px)}h2{font-size:28px}h3{font-size:21px}p,.muted{color:var(--sub);line-height:1.5}p{margin-top:12px}
+small,.eyebrow{display:flex;align-items:center;gap:7px;color:var(--sub);font-size:14px}
+em{color:var(--blue);font-style:normal}
+#app{padding:calc(30px + var(--top)) 32px calc(42px + var(--bottom));min-height:100vh;min-height:100dvh}
+header,.welcome{max-width:1136px;margin:auto}
+header,.row,.nav,.toolbar,.brand,.slider,.legend,.benefits>div,.strengths>div,.delta,.offer,.help,.time{display:flex;align-items:center}
+header,.row,.nav,.toolbar{justify-content:space-between;gap:12px}
+.brand{gap:20px}.brand>span{font-size:32px;line-height:1;font-weight:900;color:#215bfa;letter-spacing:-1.85px;-webkit-text-stroke:.65px}
+.brand small{border-left:1px solid #ccd6e7;padding:2px 0 2px 20px;font-size:15px;letter-spacing:-.25px;font-weight:500}
+.help{gap:8px;font-size:14px;color:#425675;padding:10px 15px;border-radius:22px;border:1px solid #dfe7f3;background:#ffffffb8}
+.home{display:flex;flex-direction:column}.home header{width:100%;margin:0 auto 30px}
+.welcome,.panel,.sheet{border:1px solid #e8eef6;background:white;box-shadow:0 12px 48px #204a8710,0 3px 7px #204a8704;border-radius:28px}
+.welcome{display:grid;grid-template-columns:1fr 1fr;width:100%;padding:16px;align-items:stretch;border-radius:36px}
+.intro{grid-area:1/1;padding:clamp(24px,3.6vw,48px) clamp(22px,3.3vw,46px);display:flex;flex-direction:column;justify-content:center;min-width:0}
+.greeting,.eyebrow,.badge,.time{font-weight:600;color:#2059e7}
+.greeting,.badge,.time{display:inline-flex;align-items:center;gap:7px;padding:7px 13px;background:#edf3ff;border-radius:30px;align-self:flex-start;font-size:15px;max-width:100%;overflow-wrap:anywhere}
+.greeting svg{fill:#4a82fc;color:#4a82fc}
+.intro h1{font-size:clamp(33px,4.14vw,52px);margin:20px 0 0;letter-spacing:-.049em;line-height:1.06}
+.intro p{font-size:clamp(16px,1.58vw,19px);line-height:1.42;letter-spacing:-.23px;margin-top:18px;max-width:430px}
+.benefits{display:grid;gap:13px;margin:32px 0 36px}
+.benefits>div{gap:14px;font-size:clamp(14px,1.37vw,17px);font-weight:500;letter-spacing:-.26px}
+.tile,.round,.mark,.stage>span{display:inline-flex;align-items:center;justify-content:center;flex:none}
+.tile{width:42px;height:42px;border-radius:14px}
+.c0{background:#e8f1ff;color:#2664fa}.c1{background:#ddf9ee;color:#099d78}.c2{background:#efeaff;color:#8057ed}.c3{background:#fff0df;color:#eb7a20}.c4{background:#ffe9f0;color:#d9507a}.c5{background:#e1f7fc;color:#0188a7}
+.primary,.secondary{width:100%;min-height:56px;padding:14px 18px;font-size:17px;border-radius:17px;line-height:1.25;letter-spacing:-.16px}
+.primary{color:white;background:var(--blue);box-shadow:0 5px 12px #2361ff21}
+.primary:disabled{background:#e0e7f6;color:#7889a9;opacity:1;box-shadow:none}
+.secondary{background:#eef4ff;color:#2057de}
+.startBar .primary{min-height:62px;font-size:18px;gap:14px}
+.startBar small,.saved{justify-content:center;margin-top:14px;font-size:14px;gap:7px}
+.startBar b{margin:0 3px}
+.art,.portrait{position:relative;overflow:hidden;border-radius:24px;background:#a5d9ff}
+.art{grid-area:1/2}
+.scene{width:100%;height:100%;position:absolute;inset:0}
+.fly{animation:drift 5s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(6px,-9px)}}
+@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes fillbar{from{width:var(--before)}}
+@keyframes rotate{to{transform:rotate(1turn)}}
+#app:not(.still) .sheet,#app:not(.still) .report,.welcome,dialog[open]{animation:appear .32s ease-out}
+.wizard,.loading,.report{max-width:680px;margin:42px auto 0}
+.nav{gap:16px;padding:0 6px;margin-bottom:20px;font-size:14px;color:var(--sub)}
+.round{width:42px;height:42px;background:#fff;border:1px solid var(--line);border-radius:50%;color:#304567}
+.flex{flex:1}
+.track{background:#dfe7f5;height:8px;border-radius:90px;overflow:hidden}
+.track div{background:var(--blue);height:100%;border-radius:inherit;animation:fillbar .4s ease-out}
+.sheet,.panel{padding:36px}
+.eyebrow{margin-bottom:13px;flex-wrap:wrap}
+.sheet>p{font-size:17px;margin-top:10px}
+.grades,.subjects,.options,.chips,.stats,.numbers{display:grid;gap:12px;margin:24px 0 0}
+.grades{grid-template-columns:repeat(4,1fr)}
+.grade,.subject,.option,.chip,.rate{border:1.5px solid var(--line);border-radius:17px;background:#fff}
+.grade{flex-direction:column;gap:0;min-height:98px;font-size:14px;color:#64738d}
+.grade b{font-size:29px;letter-spacing:-1px;color:var(--ink)}
+.grade.selected b{color:inherit}
+.sheet h3{margin-top:26px}
+.sheet h3+.options{margin-top:14px}
+.subjects{grid-template-columns:repeat(2,minmax(0,1fr))}
+.subject,.option{text-align:left;justify-content:flex-start;padding:12px 14px;min-height:60px;font-size:16px;letter-spacing:-.2px;font-weight:550;gap:13px}
+.subject{min-height:72px}
+.option span:not(.tile){flex:1}
+.mark{height:22px;width:22px;border-radius:50%;border:1.6px solid #c9d4e5;background:white}
+.mark.square{border-radius:7px}
+.selected{border-color:var(--blue);color:#144bd3;background:#edf3ff}
+.selected .mark,.chip.selected,.rate.selected{background:var(--blue);color:white;border-color:var(--blue)}
+.options+.option,.chips+.option,.delta+.option,.sheet>.option{width:100%;margin-top:12px}
+.actions{margin-top:28px;text-align:center}
+.actions>*+*,.dialogBody>*+*,.panel>.secondary,.panel>.primary{margin-top:12px}
+.link{color:#2357d5;min-height:36px;font-size:15px;gap:6px}
+.confidence{margin-top:20px}.confidence>div{display:flex;gap:6px;margin-top:8px}
+.rate{padding:12px 7px;flex:auto;border-radius:12px;font-size:14px;font-weight:500}
+.slider{justify-content:center;margin-top:28px;gap:26px}.score{font-size:52px;font-weight:750;line-height:1.2;color:var(--blue);width:100px}
+input[type=range]{appearance:none;width:100%;margin:26px 0 14px;border:0;border-radius:12px;height:9px;padding:0;background:linear-gradient(to right,var(--blue) var(--fill),#e2eafa var(--fill))}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:27px;height:27px;box-shadow:0 2px 9px #1f5ad948;border:4px solid white;border-radius:50%;background:var(--blue)}
+.chips,.numbers{grid-auto-flow:column;grid-auto-columns:1fr;gap:8px}.chip{min-height:48px;border-radius:13px}
+.delta:not([hidden]){display:flex;align-items:center;justify-content:center;gap:12px;margin:20px 0}.delta[hidden]{display:none}
+.delta b{color:var(--blue)}
+.question,.offer,.topicInfo,.hint{padding:20px;border-radius:18px;background:var(--back);margin-top:22px}
+.question h2{margin-top:9px;font-size:23px;line-height:1.3}
+.time{font-variant-numeric:tabular-nums}
+.sheet>.row{margin:20px 0 12px}.numbers{margin-top:16px}.answered{background:#ddf9ee;color:#088566}
+.offer{gap:15px}.offer small{margin-top:4px}.offer .tile{width:54px;height:54px;border-radius:18px}.offer svg{width:29px;height:29px}
+.loading{text-align:center;padding:80px 20px}.loading button{max-width:340px;margin-top:25px}
+.spinner{animation:rotate .9s linear infinite;margin:0 auto 24px;width:50px;height:50px;border-radius:50%;border:5px solid #dcecfc;border-top-color:var(--blue)}
+.report{max-width:800px}.panel+.panel,.toolbar+.panel{margin-top:18px}
+.stats{grid-template-columns:1fr 1fr;gap:10px}
+.stats div{padding:18px;background:#f4f7fc;border-radius:18px}
+.stats div:first-child{background:#eaf1ff;color:#1b58ec}.stats div:nth-child(2){background:#e4faf1;color:#057558}
+.stats strong{display:block;margin-top:6px;font-size:20px;letter-spacing:-.5px}
+.chartGrid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:24px;margin-top:24px}.radar{max-width:350px;margin:auto}.radar svg{width:100%;overflow:visible}
+.axis{cursor:pointer}.legend{justify-content:center;gap:16px;font-size:14px}
+.legend span:before{content:'';display:inline-block;width:16px;border-top:3px solid var(--blue);margin:0 6px 4px 0}.legend span+span:before{border-top:3px dashed #19ad87}
+.topicInfo{margin-top:12px;padding:16px}.topicInfo b{color:#1955e7;white-space:nowrap}.topicInfo p,.strengths p{font-size:15px;margin-top:6px}
+.strengths{margin-top:24px;border-top:1px solid var(--line);padding:20px 0;display:grid;gap:18px}.strengths>div{gap:14px}
+details{border-top:1px solid var(--line);padding:15px 0}summary{cursor:pointer;display:flex;align-items:center;justify-content:space-between;font-weight:600;gap:10px}summary::-webkit-details-marker{display:none}details[open] summary svg{transform:rotate(180deg)}
+.review{padding:12px 0}.review strong{color:#058565}
+.coach{display:flex;align-items:flex-start;gap:22px;background:#edf3ff}.portrait{width:92px;height:92px;border-radius:50%;flex:none}.portrait svg{transform:scale(1.7) translate(9%,2%)}
+.path{margin-top:24px}.stage{display:flex;gap:16px;position:relative;padding-bottom:24px}.stage:last-child{padding-bottom:0}
+.stage:not(:last-child):before{content:'';position:absolute;left:18px;top:36px;bottom:0;border-left:2px dashed #c5d8ff}
+.stage>span{background:#eaf1ff;color:#1b5bff;width:38px;height:38px;border-radius:50%;font-weight:700}
+.stage h3{margin:6px 0}.stage p{margin:8px 0}.stage small{color:#1952cc}.outcome,.saved,.hint{display:flex;align-items:flex-start;gap:6px}.outcome{color:#07775c;font-size:15px}.outcome svg{margin-top:2px}
+.hint{font-size:14px;padding:14px;color:#596a84;gap:9px}.hint svg{margin-top:2px}
+.product{border:1px solid var(--line);border-radius:22px;padding:22px;margin-top:18px}
+.best{background:#f8fbff;border-color:#79a6fe}.badge{font-size:13px;align-self:center}
+.product h3{margin:16px 0 6px}.product button{margin-top:16px}.cover{width:40%;border-radius:13px}.muted{font-size:14px}
+.saved{align-items:center}
+dialog{border:none;padding:0;width:min(440px,93vw);max-height:88dvh;border-radius:24px;color:var(--ink);box-shadow:0 12px 72px #08295326}
+dialog::backdrop{background:#0e244765;backdrop-filter:blur(4px)}
+.dialogBody{padding:24px}.dialogBody h2{font-size:24px}
+label{display:block;margin:16px 0;font-weight:550}
+label input:not([type=checkbox]){width:100%;padding:14px;border:1px solid #ccd5e5;border-radius:14px;font-size:16px;margin-top:8px}
+.agree{display:flex;align-items:flex-start;gap:8px;font-size:13px;font-weight:400}.agree input{flex:none;accent-color:var(--blue);width:20px;height:20px}
+#formError{font-size:14px;color:#ba4320;margin-bottom:10px}
+#toast{position:fixed;bottom:calc(22px + var(--bottom));left:50%;transform:translate(-50%,8px);padding:12px 20px;color:white;background:#162344;border-radius:16px;width:max-content;max-width:90vw;pointer-events:none;opacity:0;z-index:20;transition:.24s}#toast.show{opacity:1;transform:translate(-50%,0)}
+@media(hover:hover){.primary:enabled:hover{background:#114beb;box-shadow:0 6px 18px #2361ff40}.option:hover,.grade:hover,.subject:hover,.chip:hover,.rate:hover,.round:hover,.help:hover{border-color:#82aaff}.link:hover{color:#0043ee}.secondary:hover{background:#e0ebff}}
+@media(min-width:761px) and (max-width:980px){
+ #app{padding-left:20px;padding-right:20px}.welcome{grid-template-columns:53fr 47fr}.intro{padding-left:18px;padding-right:18px}.intro h1{font-size:3.98vw}.benefits{gap:9px;margin:22px 0}.benefits>div{gap:9px}.art .scene{object-position:center}
+}
+@media(min-width:761px) and (max-height:800px){
+ #app{padding-top:calc(20px + var(--top));padding-bottom:24px}.home header{margin-bottom:20px}.intro{padding-top:22px;padding-bottom:22px}.benefits{margin:22px 0 26px;gap:10px}.intro h1{margin-top:16px}.intro p{margin-top:14px}.wizard{margin-top:22px}
+}
+@media(max-width:760px){
+ #app{padding:calc(16px + var(--top)) 16px calc(22px + var(--bottom))}
+ header{height:38px}.home header{margin-bottom:16px}.brand>span{font-size:27px}.brand small{display:none}.help{font-size:12px;padding:8px 10px;gap:5px}.help svg{width:17px;height:17px}
+ .home{background:white}.welcome{display:flex;flex-direction:column;box-shadow:none;padding:0;border:0;max-width:510px;margin:0 auto;flex:1}
+ .art{height:clamp(58vw,27dvh,278px);border-radius:22px;flex:none}
+ .art .scene{height:auto;aspect-ratio:600/660;top:50%;transform:translateY(-50%)}
+ .art .summit{transform:translate(0,113px)}.art .valley{transform:translate(0,22px)}
+ .art .fox{transform:translate(42px,86px) scale(.71)}
+ .art .fly{transform:translate(-30px,133px) scale(.72);animation:none}
+ .intro{padding:18px 4px 0;flex:1;justify-content:flex-start}.greeting{font-size:14px;background:none;padding:0;gap:5px}.greeting svg{width:16px}
+ .intro h1{font-size:clamp(29px,8.5vw,39px);line-height:1.04;margin-top:8px}.intro p{font-size:16px;line-height:1.38;margin-top:11px}
+ .benefits{margin:20px 0 14px;gap:11px}.benefits>div{gap:11px;font-size:15px;line-height:1.26}
+ .tile{width:36px;height:36px;border-radius:12px}.tile svg{width:20px;height:20px}
+ .startBar,.actions{position:sticky;bottom:0;background:white;z-index:2;margin-top:auto;padding:12px 0 calc(10px + var(--bottom));box-shadow:0 -10px 12px -8px #fff}
+ .startBar .primary{min-height:56px;font-size:17px}.startBar small{margin-top:9px;font-size:13px}
+ .wizard,.report,.loading{margin-top:20px}.nav{padding:0;margin-bottom:16px;font-size:13px}.round{width:38px;height:38px}
+ .sheet,.panel{padding:22px 18px;border-radius:23px}.sheet{padding-bottom:6px}.actions{margin-top:18px;padding-bottom:calc(13px + var(--bottom));border-radius:0 0 14px 14px}
+ h1{font-size:clamp(25px,6.6vw,32px)}h2{font-size:24px}h3{font-size:19px}.sheet>p,.muted,p{font-size:15px}
+ .grades,.subjects,.options{gap:9px;margin-top:20px}.grade{font-size:13px;min-height:80px;border-radius:14px}.grade b{font-size:24px}
+ .subject{flex-direction:column;gap:7px;padding:11px 1px;font-size:clamp(12px,3.39vw,16px);min-height:85px;text-align:center}
+ .option{font-size:15px;gap:10px;min-height:54px;padding:11px 12px}.mark{width:20px;height:20px}.chips,.numbers{gap:5px}.chip{font-size:14px;min-height:42px}
+ .confidence>div{display:grid;grid-template-columns:1fr 1fr}.confidence{margin-top:16px}.rate{font-size:13px;padding:9px 2px}
+ .question,.offer{padding:15px;gap:10px}.question h2{font-size:20px}.eyebrow,small,.offer small{font-size:13px}.offer{font-size:15px}.offer .tile{width:40px;height:40px;border-radius:14px}
+ .toolbar .link{font-size:14px}.stats div{padding:12px}.stats strong{font-size:16px}.stats small{font-size:12px}.stats{gap:7px}
+ .chartGrid{grid-template-columns:1fr}.coach{display:block}.portrait{float:right;width:68px;height:68px;margin:0 0 8px 10px}
+ .stage{gap:12px}.product{padding:15px}.badge{padding:7px 9px;font-size:12px}
+}
+@media(min-width:510px) and (max-width:760px){.art{height:305px}}
+@media(max-width:370px){#app{padding-left:10px;padding-right:10px}.help span{display:none}.sheet,.panel{padding-left:13px;padding-right:13px}.primary,.secondary{font-size:15px}.intro p{font-size:15px}.benefits>div{font-size:14px}.subject{font-size:12px}.confidence .rate{font-size:12px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.extraInputs{margin-top:24px;border-top:1px solid var(--line)}
+.extraInputs input{max-width:100%;display:block;min-width:0;background:#fff}
+.extraInputs input::placeholder{color:#75839c;font-weight:400}
+.report .panel{overflow-wrap:anywhere}
+.strategyReport h1{font-size:clamp(26px,4.8vw,38px)}
+.strategyReport .stats strong{font-size:18px}
+.strategyReport .reportNote,.strategyReport .fine{margin:18px 0;line-height:1.5;font-size:14px}
+.today,.mapPart{display:flex;align-items:flex-start;gap:15px;margin-top:22px}
+.today{border-radius:20px;padding:20px;background:#edf4ff}.today .tile{color:#fff;background:var(--blue)}
+.today p,.mapPart p{margin-top:6px}.today p{color:#32496c}
+.topicButtons,.weekTabs{display:flex;gap:7px;margin:16px 0;flex-wrap:wrap}
+.topicButtons .chip{font-size:13px;font-weight:550;min-height:36px;padding:7px 10px;text-align:left;max-width:100%}
+.strategyReport .topicInfo h3{margin:7px 0}
+.strategyReport .fact{margin:14px 0}.fact p{margin-top:6px}
+.strategyReport .mapPart{padding:17px 0 0;border-top:1px solid var(--line)}
+.mapPart h3{margin-top:8px}
+.mapPart .fact:last-child{margin-bottom:0}
+.strategyReport .mapPart+.topicInfo{margin-top:26px}
+.strategyReport .path{margin-bottom:18px}
+.strategyReport details+p{margin-top:16px}
+.weekTabs{background:#f1f5fc;border-radius:17px;padding:5px;margin-top:23px}
+.weekTabs button{flex:1;min-width:0;min-height:43px;font-size:15px}
+.weekTabs .chip:not(.selected){border-color:transparent;background:transparent;color:#526689}
+.weekLabel{margin-bottom:10px}.weekLabel small{flex:none}
+.sessions{margin:18px 0 20px;display:grid;gap:12px}
+.sessions .option{align-items:flex-start;font-weight:400;line-height:1.5;padding:16px}
+.sessions .option b{display:block;font-size:14px;margin-bottom:5px;color:var(--blue)}
+.sessions .selected{background:#f0fcf8;border-color:#6fd4b9;color:#09765d}
+.sessions .selected .mark{background:#189975;border-color:#189975}
+.sessions .selected b{color:inherit}
+#courses details{margin-top:20px}
+#courses .badge{align-self:center}
+.strategyReport h3+small{margin-top:7px}
+@media(max-width:520px){
+.today{padding:15px;gap:10px}.today h3{font-size:18px}
+.strategyReport .stats strong{font-size:15px}
+.mapPart{gap:11px}.weekLabel strong{font-size:15px}
+.strategyReport .chartGrid{margin-top:10px}
+.strategyReport .reportNote{font-size:13px}
+}
+
+.headerTools,.courseType,.workload{display:flex;align-items:center;gap:10px}
+.headerTools .help{white-space:nowrap}
+.availableTitle{margin-top:30px;padding-top:24px;border-top:1px solid var(--line)}
+.product .teacher{color:#284384;font-weight:600;margin:10px 0 4px}
+.product .workload{border-radius:12px;padding:12px;background:#eef4ff;margin:14px 0;color:#2957b8;align-items:flex-start;font-size:14px}
+.workload svg{margin-top:2px}.workload p{font-size:14px;color:#364a72;margin-top:5px}
+.product details{font-size:15px;border-bottom:1px solid var(--line)}
+.product .row button{margin-top:0}.courseType small{font-weight:600}
+#courses>.link{margin-top:14px;width:100%}
+dialog:has(.catalogBody){width:min(620px,95vw)}
+.catalogBody input,.catalogBody select{appearance:auto;width:100%;padding:11px 10px;border-radius:12px;border:1px solid #dce4f2;color:#203856;background:white;font-size:16px;min-width:0}
+.filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:9px 0 14px}
+.filters select{font-size:14px;padding:10px 6px}
+#catalogList{overflow:auto;max-height:41vh;max-height:41dvh;overscroll-behavior:contain}
+#catalogList>small{margin:0 0 8px}
+.listing{width:100%;padding:14px 2px;justify-content:flex-start;line-height:1.32;text-align:left;border-top:1px solid var(--line);font-size:15px}
+.listing span:not(.tile){flex:1;min-width:0;overflow-wrap:anywhere}
+.listing small{font-size:13px;margin-top:5px;font-weight:400}
+.listing:hover{background:#f7faff}
+@media(max-width:850px){.brand small{display:none}}
+@media(max-width:520px){
+.headerTools{gap:6px}.headerTools .help:not(.browseBtn) span{display:none}
+.headerTools .help{padding:8px}.headerTools .browseBtn span{display:inline}
+.listing{font-size:14px}.listing .tile{width:32px;height:32px}.listing small{font-size:12px}
+dialog:has(.catalogBody) .dialogBody{padding:16px}.product .courseType{gap:6px}.courseType small{font-size:12px}
+}
+@media(max-width:345px){.headerTools .browseBtn span{display:none}.brand>span{font-size:24px}}
+
+.exampleLink{width:100%;font-size:15px;color:#2059e7;padding:12px 0 4px;min-height:40px}
+.exampleLink:hover{text-decoration:underline}
+.sampleHead{font-size:14px;color:#3150b0;flex-wrap:wrap}.startOwn{width:100%;margin-top:18px}
+.startBar small{flex-wrap:wrap}
+@media(max-width:480px){.startBar small{margin-top:8px;font-size:12px}.exampleLink{font-size:14px;padding-top:8px}}
+</style>
+<script src="https://telegram.org/js/telegram-web-app.js?65"></script>
+</head><body>
+<div id="app"></div><dialog id="modal"></dialog><div id="toast" role="status"></div>
+<script>
+const CONFIG = {
+  demo: true, grades: [5,6,7,8,9,10,11], trialMinutes:20,
+  // Минимальный класс, иконка, цвет
+  subjects: {
+    'Математика':[5,'Calculator',0], 'Русский язык':[5,'Feather',1], 'Физика':[7,'Atom',2],
+    'Информатика':[7,'SquareCode',3], 'Обществознание':[6,'UsersRound',4],
+    'Английский язык':[5,'Languages',5], 'История':[5,'Landmark',3], 'Биология':[5,'Dna',1],
+    'Химия':[8,'FlaskConical',2], 'География':[5,'Earth',0], 'Литература':[5,'BookOpen',4]
+  }
+};
+
+</script><script>
+/*
+ISC License
+
+Copyright (c) 2026 Lucide Icons and Contributors
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+---
+
+The following Lucide icons are derived from the Feather project:
+
+airplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out
+
+The MIT License (MIT) (for the icons listed above)
+
+Copyright (c) 2013-present Cole Bemis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+*/
+const ICONS={"ArrowRight":"<path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/>","ArrowLeft":"<path d=\"m12 19-7-7 7-7\"/><path d=\"M19 12H5\"/>","ArrowUpRight":"<path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/>","CircleHelp":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3\"/><path d=\"M12 17h.01\"/>","Clock":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 6v6l4 2\"/>","Clock3":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 6v6h4\"/>","Timer":"<line x1=\"10\" x2=\"14\" y1=\"2\" y2=\"2\"/><line x1=\"12\" x2=\"15\" y1=\"14\" y2=\"11\"/><circle cx=\"12\" cy=\"14\" r=\"8\"/>","BookOpen":"<path d=\"M12 7v14\"/><path d=\"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z\"/>","Blocks":"<path d=\"M10 22V7a1 1 0 0 0-1-1H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5a1 1 0 0 0-1-1H2\"/><rect x=\"14\" y=\"2\" width=\"8\" height=\"8\" rx=\"1\"/>","TriangleAlert":"<path d=\"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3\"/><path d=\"M12 9v4\"/><path d=\"M12 17h.01\"/>","Target":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><circle cx=\"12\" cy=\"12\" r=\"6\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/>","ChartNoAxesColumn":"<path d=\"M5 21v-6\"/><path d=\"M12 21V3\"/><path d=\"M19 21V9\"/>","TrendingUp":"<path d=\"M16 7h6v6\"/><path d=\"m22 7-8.5 8.5-5-5L2 17\"/>","Route":"<circle cx=\"6\" cy=\"19\" r=\"3\"/><path d=\"M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15\"/><circle cx=\"18\" cy=\"5\" r=\"3\"/>","ListChecks":"<path d=\"M13 5h8\"/><path d=\"M13 12h8\"/><path d=\"M13 19h8\"/><path d=\"m3 17 2 2 4-4\"/><path d=\"m3 7 2 2 4-4\"/>","Check":"<path d=\"M20 6 9 17l-5-5\"/>","CheckCheck":"<path d=\"M18 6 7 17l-5-5\"/><path d=\"m22 10-7.5 7.5L13 16\"/>","CircleCheck":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"m9 12 2 2 4-4\"/>","Circle":"<circle cx=\"12\" cy=\"12\" r=\"10\"/>","X":"<path d=\"M18 6 6 18\"/><path d=\"m6 6 12 12\"/>","Plus":"<path d=\"M5 12h14\"/><path d=\"M12 5v14\"/>","Minus":"<path d=\"M5 12h14\"/>","RotateCcw":"<path d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\"/><path d=\"M3 3v5h5\"/>","RotateCw":"<path d=\"M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8\"/><path d=\"M21 3v5h-5\"/>","MapPin":"<path d=\"M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0\"/><circle cx=\"12\" cy=\"10\" r=\"3\"/>","Flag":"<path d=\"M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.333 2q2 0 3.067-.8A1 1 0 0 1 20 4v10a1 1 0 0 1-.4.8A6 6 0 0 1 16 16c-3 0-5-2-8-2a6 6 0 0 0-4 1.528\"/>","GraduationCap":"<path d=\"M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z\"/><path d=\"M22 10v6\"/><path d=\"M6 12.5V16a6 3 0 0 0 12 0v-3.5\"/>","School":"<path d=\"M14 21v-3a2 2 0 0 0-4 0v3\"/><path d=\"M18 4.933V21\"/><path d=\"m4 6 7.106-3.79a2 2 0 0 1 1.788 0L20 6\"/><path d=\"m6 11-3.52 2.147a1 1 0 0 0-.48.854V19a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a1 1 0 0 0-.48-.853L18 11\"/><path d=\"M6 4.933V21\"/><circle cx=\"12\" cy=\"9\" r=\"2\"/>","Award":"<path d=\"m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526\"/><circle cx=\"12\" cy=\"8\" r=\"6\"/>","Trophy":"<path d=\"M10 14.66v1.626a2 2 0 0 1-.976 1.696A5 5 0 0 0 7 21.978\"/><path d=\"M14 14.66v1.626a2 2 0 0 0 .976 1.696A5 5 0 0 1 17 21.978\"/><path d=\"M18 9h1.5a1 1 0 0 0 0-5H18\"/><path d=\"M4 22h16\"/><path d=\"M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z\"/><path d=\"M6 9H4.5a1 1 0 0 1 0-5H6\"/>","Medal":"<path d=\"M7.21 15 2.66 7.14a2 2 0 0 1 .13-2.2L4.4 2.8A2 2 0 0 1 6 2h12a2 2 0 0 1 1.6.8l1.6 2.14a2 2 0 0 1 .14 2.2L16.79 15\"/><path d=\"M11 12 5.12 2.2\"/><path d=\"m13 12 5.88-9.8\"/><path d=\"M8 7h8\"/><circle cx=\"12\" cy=\"17\" r=\"5\"/><path d=\"M12 18v-2h-.5\"/>","Atom":"<circle cx=\"12\" cy=\"12\" r=\"1\"/><path d=\"M20.2 20.2c2.04-2.03.02-7.36-4.5-11.9-4.54-4.52-9.87-6.54-11.9-4.5-2.04 2.03-.02 7.36 4.5 11.9 4.54 4.52 9.87 6.54 11.9 4.5Z\"/><path d=\"M15.7 15.7c4.52-4.54 6.54-9.87 4.5-11.9-2.03-2.04-7.36-.02-11.9 4.5-4.52 4.54-6.54 9.87-4.5 11.9 2.03 2.04 7.36.02 11.9-4.5Z\"/>","FlaskConical":"<path d=\"M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2\"/><path d=\"M6.453 15h11.094\"/><path d=\"M8.5 2h7\"/>","Globe":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20\"/><path d=\"M2 12h20\"/>","Earth":"<path d=\"M21.54 15H17a2 2 0 0 0-2 2v4.54\"/><path d=\"M7 3.34V5a3 3 0 0 0 3 3a2 2 0 0 1 2 2c0 1.1.9 2 2 2a2 2 0 0 0 2-2c0-1.1.9-2 2-2h3.17\"/><path d=\"M11 21.95V18a2 2 0 0 0-2-2a2 2 0 0 1-2-2v-1a2 2 0 0 0-2-2H2.05\"/><circle cx=\"12\" cy=\"12\" r=\"10\"/>","Dna":"<path d=\"m10 16 1.5 1.5\"/><path d=\"m14 8-1.5-1.5\"/><path d=\"M15 2c-1.798 1.998-2.518 3.995-2.807 5.993\"/><path d=\"m16.5 10.5 1 1\"/><path d=\"m17 6-2.891-2.891\"/><path d=\"M2 15c6.667-6 13.333 0 20-6\"/><path d=\"m20 9 .891.891\"/><path d=\"M3.109 14.109 4 15\"/><path d=\"m6.5 12.5 1 1\"/><path d=\"m7 18 2.891 2.891\"/><path d=\"M9 22c1.798-1.998 2.518-3.995 2.807-5.993\"/>","Landmark":"<path d=\"M10 18v-7\"/><path d=\"M11.12 2.198a2 2 0 0 1 1.76.006l7.866 3.847c.476.233.31.949-.22.949H3.474c-.53 0-.695-.716-.22-.949z\"/><path d=\"M14 18v-7\"/><path d=\"M18 18v-7\"/><path d=\"M3 22h18\"/><path d=\"M6 18v-7\"/>","UsersRound":"<path d=\"M18 21a8 8 0 0 0-16 0\"/><circle cx=\"10\" cy=\"8\" r=\"5\"/><path d=\"M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3\"/>","Languages":"<path d=\"m5 8 6 6\"/><path d=\"m4 14 6-6 2-3\"/><path d=\"M2 5h12\"/><path d=\"M7 2h1\"/><path d=\"m22 22-5-10-5 10\"/><path d=\"M14 18h6\"/>","Calculator":"<rect width=\"16\" height=\"20\" x=\"4\" y=\"2\" rx=\"2\"/><line x1=\"8\" x2=\"16\" y1=\"6\" y2=\"6\"/><line x1=\"16\" x2=\"16\" y1=\"14\" y2=\"18\"/><path d=\"M16 10h.01\"/><path d=\"M12 10h.01\"/><path d=\"M8 10h.01\"/><path d=\"M12 14h.01\"/><path d=\"M8 14h.01\"/><path d=\"M12 18h.01\"/><path d=\"M8 18h.01\"/>","SquareCode":"<path d=\"m10 9-3 3 3 3\"/><path d=\"m14 15 3-3-3-3\"/><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/>","Feather":"<path d=\"M12.67 19a2 2 0 0 0 1.416-.588l6.154-6.172a6 6 0 0 0-8.49-8.49L5.586 9.914A2 2 0 0 0 5 11.328V18a1 1 0 0 0 1 1z\"/><path d=\"M16 8 2 22\"/><path d=\"M17.5 15H9\"/>","BookMarked":"<path d=\"M10 2v8l3-3 3 3V2\"/><path d=\"M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20\"/>","Sparkles":"<path d=\"M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z\"/><path d=\"M20 2v4\"/><path d=\"M22 4h-4\"/><circle cx=\"4\" cy=\"20\" r=\"2\"/>","Lightbulb":"<path d=\"M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5\"/><path d=\"M9 18h6\"/><path d=\"M10 22h4\"/>","NotebookPen":"<path d=\"M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4\"/><path d=\"M2 6h4\"/><path d=\"M2 10h4\"/><path d=\"M2 14h4\"/><path d=\"M2 18h4\"/><path d=\"M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z\"/>","PenTool":"<path d=\"M15.707 21.293a1 1 0 0 1-1.414 0l-1.586-1.586a1 1 0 0 1 0-1.414l5.586-5.586a1 1 0 0 1 1.414 0l1.586 1.586a1 1 0 0 1 0 1.414z\"/><path d=\"m18 13-1.375-6.874a1 1 0 0 0-.746-.776L3.235 2.028a1 1 0 0 0-1.207 1.207L5.35 15.879a1 1 0 0 0 .776.746L13 18\"/><path d=\"m2.3 2.3 7.286 7.286\"/><circle cx=\"11\" cy=\"11\" r=\"2\"/>","Pencil":"<path d=\"M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z\"/><path d=\"m15 5 4 4\"/>","Ruler":"<path d=\"M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z\"/><path d=\"m14.5 12.5 2-2\"/><path d=\"m11.5 9.5 2-2\"/><path d=\"m8.5 6.5 2-2\"/><path d=\"m17.5 15.5 2-2\"/>","Compass":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z\"/>","Rocket":"<path d=\"M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5\"/><path d=\"M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09\"/><path d=\"M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z\"/><path d=\"M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05\"/>","Brain":"<path d=\"M12 18V5\"/><path d=\"M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4\"/><path d=\"M17.598 6.5A3 3 0 1 0 12 5a3 3 0 1 0-5.598 1.5\"/><path d=\"M17.997 5.125a4 4 0 0 1 2.526 5.77\"/><path d=\"M18 18a4 4 0 0 0 2-7.464\"/><path d=\"M19.967 17.483A4 4 0 1 1 12 18a4 4 0 1 1-7.967-.517\"/><path d=\"M6 18a4 4 0 0 1-2-7.464\"/><path d=\"M6.003 5.125a4 4 0 0 0-2.526 5.77\"/>","Zap":"<path d=\"M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z\"/>","UserRound":"<circle cx=\"12\" cy=\"8\" r=\"5\"/><path d=\"M20 21a8 8 0 0 0-16 0\"/>","MonitorPlay":"<path d=\"M15.033 9.44a.647.647 0 0 1 0 1.12l-4.065 2.352a.645.645 0 0 1-.968-.56V7.648a.645.645 0 0 1 .967-.56z\"/><path d=\"M12 17v4\"/><path d=\"M8 21h8\"/><rect x=\"2\" y=\"3\" width=\"20\" height=\"14\" rx=\"2\"/>","Laptop":"<path d=\"M18 5a2 2 0 0 1 2 2v8.526a2 2 0 0 0 .212.897l1.068 2.127a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45l1.068-2.127A2 2 0 0 0 4 15.526V7a2 2 0 0 1 2-2z\"/><path d=\"M20.054 15.987H3.946\"/>","Headphones":"<path d=\"M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3\"/>","Presentation":"<path d=\"M2 3h20\"/><path d=\"M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3\"/><path d=\"m7 21 5-5 5 5\"/>","MessageCircle":"<path d=\"M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719\"/>","HeartHandshake":"<path d=\"M19.414 14.414C21 12.828 22 11.5 22 9.5a5.5 5.5 0 0 0-9.591-3.676.6.6 0 0 1-.818.001A5.5 5.5 0 0 0 2 9.5c0 2.3 1.5 4 3 5.5l5.535 5.362a2 2 0 0 0 2.879.052 2.12 2.12 0 0 0-.004-3 2.124 2.124 0 1 0 3-3 2.124 2.124 0 0 0 3.004 0 2 2 0 0 0 0-2.828l-1.881-1.882a2.41 2.41 0 0 0-3.409 0l-1.71 1.71a2 2 0 0 1-2.828 0 2 2 0 0 1 0-2.828l2.823-2.762\"/>","Send":"<path d=\"M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z\"/><path d=\"m21.854 2.147-10.94 10.939\"/>","Phone":"<path d=\"M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384\"/>","ShoppingBag":"<path d=\"M16 10a4 4 0 0 1-8 0\"/><path d=\"M3.103 6.034h17.794\"/><path d=\"M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z\"/>","ShoppingCart":"<circle cx=\"8\" cy=\"21\" r=\"1\"/><circle cx=\"19\" cy=\"21\" r=\"1\"/><path d=\"M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12\"/>","ShieldCheck":"<path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\"/><path d=\"m9 12 2 2 4-4\"/>","ChevronRight":"<path d=\"m9 18 6-6-6-6\"/>","ChevronLeft":"<path d=\"m15 18-6-6 6-6\"/>","ChevronDown":"<path d=\"m6 9 6 6 6-6\"/>","ChevronUp":"<path d=\"m18 15-6-6-6 6\"/>","Menu":"<path d=\"M4 5h16\"/><path d=\"M4 12h16\"/><path d=\"M4 19h16\"/>","Ellipsis":"<circle cx=\"12\" cy=\"12\" r=\"1\"/><circle cx=\"19\" cy=\"12\" r=\"1\"/><circle cx=\"5\" cy=\"12\" r=\"1\"/>","CheckCircle2":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"m9 12 2 2 4-4\"/>","Lock":"<rect width=\"18\" height=\"11\" x=\"3\" y=\"11\" rx=\"2\" ry=\"2\"/><path d=\"M7 11V7a5 5 0 0 1 10 0v4\"/>","Info":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 16v-4\"/><path d=\"M12 8h.01\"/>","CalendarDays":"<path d=\"M8 2v4\"/><path d=\"M16 2v4\"/><rect width=\"18\" height=\"18\" x=\"3\" y=\"4\" rx=\"2\"/><path d=\"M3 10h18\"/><path d=\"M8 14h.01\"/><path d=\"M12 14h.01\"/><path d=\"M16 14h.01\"/><path d=\"M8 18h.01\"/><path d=\"M12 18h.01\"/><path d=\"M16 18h.01\"/>","Layers":"<path d=\"M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z\"/><path d=\"M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12\"/><path d=\"M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17\"/>","Star":"<path d=\"M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z\"/>","RefreshCw":"<path d=\"M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8\"/><path d=\"M21 3v5h-5\"/><path d=\"M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16\"/><path d=\"M8 16H3v5\"/>","Hand":"<path d=\"M18 11V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2\"/><path d=\"M14 10V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v2\"/><path d=\"M10 10.5V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2v8\"/><path d=\"M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15\"/>","Heart":"<path d=\"M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5\"/>","Radar":"<path d=\"M19.07 4.93A10 10 0 0 0 6.99 3.34\"/><path d=\"M4 6h.01\"/><path d=\"M2.29 9.62A10 10 0 1 0 21.31 8.35\"/><path d=\"M16.24 7.76A6 6 0 1 0 8.23 16.67\"/><path d=\"M12 18h.01\"/><path d=\"M17.99 11.66A6 6 0 0 1 15.77 16.67\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/><path d=\"m13.41 10.59 5.66-5.66\"/>","ChartPie":"<path d=\"M21 12c.552 0 1.005-.449.95-.998a10 10 0 0 0-8.953-8.951c-.55-.055-.998.398-.998.95v8a1 1 0 0 0 1 1z\"/><path d=\"M21.21 15.89A10 10 0 1 1 8 2.83\"/>","Gauge":"<path d=\"m12 14 4-4\"/><path d=\"M3.34 19a10 10 0 1 1 17.32 0\"/>","ListRestart":"<path d=\"M21 5H3\"/><path d=\"M7 12H3\"/><path d=\"M7 19H3\"/><path d=\"M12 18a5 5 0 0 0 9-3 4.5 4.5 0 0 0-4.5-4.5c-1.33 0-2.54.54-3.41 1.41L11 14\"/><path d=\"M11 10v4h4\"/>","ClipboardCheck":"<rect width=\"8\" height=\"4\" x=\"8\" y=\"2\" rx=\"1\" ry=\"1\"/><path d=\"M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2\"/><path d=\"m9 14 2 2 4-4\"/>","Waypoints":"<path d=\"m10.586 5.414-5.172 5.172\"/><path d=\"m18.586 13.414-5.172 5.172\"/><path d=\"M6 12h12\"/><circle cx=\"12\" cy=\"20\" r=\"2\"/><circle cx=\"12\" cy=\"4\" r=\"2\"/><circle cx=\"20\" cy=\"12\" r=\"2\"/><circle cx=\"4\" cy=\"12\" r=\"2\"/>","Mountain":"<path d=\"m8 3 4 8 5-5 5 15H2L8 3z\"/>","Sun":"<circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2\"/><path d=\"M12 20v2\"/><path d=\"m4.93 4.93 1.41 1.41\"/><path d=\"m17.66 17.66 1.41 1.41\"/><path d=\"M2 12h2\"/><path d=\"M20 12h2\"/><path d=\"m6.34 17.66-1.41 1.41\"/><path d=\"m19.07 4.93-1.41 1.41\"/>","Smile":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M8 14s1.5 2 4 2 4-2 4-2\"/><line x1=\"9\" x2=\"9.01\" y1=\"9\" y2=\"9\"/><line x1=\"15\" x2=\"15.01\" y1=\"9\" y2=\"9\"/>","CircleUserRound":"<path d=\"M17.925 20.056a6 6 0 0 0-11.851.001\"/><circle cx=\"12\" cy=\"11\" r=\"4\"/><circle cx=\"12\" cy=\"12\" r=\"10\"/>","Book":"<path d=\"M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20\"/>","KeyRound":"<path d=\"M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z\"/><circle cx=\"16.5\" cy=\"7.5\" r=\".5\" fill=\"currentColor\"/>","BadgeCheck":"<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z\"/><path d=\"m9 12 2 2 4-4\"/>","ExternalLink":"<path d=\"M15 3h6v6\"/><path d=\"M10 14 21 3\"/><path d=\"M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6\"/>","Calendar":"<path d=\"M8 2v4\"/><path d=\"M16 2v4\"/><rect width=\"18\" height=\"18\" x=\"3\" y=\"4\" rx=\"2\"/><path d=\"M3 10h18\"/>","CheckSquare":"<path d=\"M21 10.656V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h12.344\"/><path d=\"m9 11 3 3L22 4\"/>","FileText":"<path d=\"M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z\"/><path d=\"M14 2v5a1 1 0 0 0 1 1h5\"/><path d=\"M10 9H8\"/><path d=\"M16 13H8\"/><path d=\"M16 17H8\"/>","ChartColumn":"<path d=\"M3 3v16a2 2 0 0 0 2 2h16\"/><path d=\"M18 17V9\"/><path d=\"M13 17V5\"/><path d=\"M8 17v-3\"/>","List":"<path d=\"M3 5h.01\"/><path d=\"M3 12h.01\"/><path d=\"M3 19h.01\"/><path d=\"M8 5h13\"/><path d=\"M8 12h13\"/><path d=\"M8 19h13\"/>","Filter":"<path d=\"M10 20a1 1 0 0 0 .553.895l2 1A1 1 0 0 0 14 21v-7a2 2 0 0 1 .517-1.341L21.74 4.67A1 1 0 0 0 21 3H3a1 1 0 0 0-.742 1.67l7.225 7.989A2 2 0 0 1 10 14z\"/>","Eye":"<path d=\"M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>","HandHelping":"<path d=\"M11 12h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 14\"/><path d=\"m7 18 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9\"/><path d=\"m2 13 6 6\"/>","Save":"<path d=\"M15.2 3a2 2 0 0 1 1.4.6l3.8 3.8a2 2 0 0 1 .6 1.4V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z\"/><path d=\"M17 21v-7a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v7\"/><path d=\"M7 3v4a1 1 0 0 0 1 1h7\"/>","Pause":"<rect x=\"14\" y=\"3\" width=\"5\" height=\"18\" rx=\"1\"/><rect x=\"5\" y=\"3\" width=\"5\" height=\"18\" rx=\"1\"/>","LogOut":"<path d=\"m16 17 5-5-5-5\"/><path d=\"M21 12H9\"/><path d=\"M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4\"/>","CircleAlert":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><line x1=\"12\" x2=\"12\" y1=\"8\" y2=\"12\"/><line x1=\"12\" x2=\"12.01\" y1=\"16\" y2=\"16\"/>","MousePointerClick":"<path d=\"M14 4.1 12 6\"/><path d=\"m5.1 8-2.9-.8\"/><path d=\"m6 12-1.9 2\"/><path d=\"M7.2 2.2 8 5.1\"/><path d=\"M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z\"/>","Hourglass":"<path d=\"M5 22h14\"/><path d=\"M5 2h14\"/><path d=\"M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22\"/><path d=\"M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2\"/>","Search":"<path d=\"m21 21-4.34-4.34\"/><circle cx=\"11\" cy=\"11\" r=\"8\"/>","Focus":"<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M3 7V5a2 2 0 0 1 2-2h2\"/><path d=\"M17 3h2a2 2 0 0 1 2 2v2\"/><path d=\"M21 17v2a2 2 0 0 1-2 2h-2\"/><path d=\"M7 21H5a2 2 0 0 1-2-2v-2\"/>","Footprints":"<path d=\"M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z\"/><path d=\"M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z\"/><path d=\"M16 17h4\"/><path d=\"M4 13h4\"/>","BookOpenCheck":"<path d=\"M12 21V7\"/><path d=\"m16 12 2 2 4-4\"/><path d=\"M22 6V4a1 1 0 0 0-1-1h-5a4 4 0 0 0-4 4 4 4 0 0 0-4-4H3a1 1 0 0 0-1 1v13a1 1 0 0 0 1 1h6a3 3 0 0 1 3 3 3 3 0 0 1 3-3h6a1 1 0 0 0 1-1v-1.3\"/>","HelpCircle":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3\"/><path d=\"M12 17h.01\"/>","Loader":"<path d=\"M12 2v4\"/><path d=\"m16.2 7.8 2.9-2.9\"/><path d=\"M18 12h4\"/><path d=\"m16.2 16.2 2.9 2.9\"/><path d=\"M12 18v4\"/><path d=\"m4.9 19.1 2.9-2.9\"/><path d=\"M2 12h4\"/><path d=\"m4.9 4.9 2.9 2.9\"/>","CircleDashed":"<path d=\"M10.1 2.182a10 10 0 0 1 3.8 0\"/><path d=\"M13.9 21.818a10 10 0 0 1-3.8 0\"/><path d=\"M17.609 3.721a10 10 0 0 1 2.69 2.7\"/><path d=\"M2.182 13.9a10 10 0 0 1 0-3.8\"/><path d=\"M20.279 17.609a10 10 0 0 1-2.7 2.69\"/><path d=\"M21.818 10.1a10 10 0 0 1 0 3.8\"/><path d=\"M3.721 6.391a10 10 0 0 1 2.7-2.69\"/><path d=\"M6.391 20.279a10 10 0 0 1-2.69-2.7\"/>","TrendingDown":"<path d=\"M16 17h6v-6\"/><path d=\"m22 17-8.5-8.5-5 5L2 7\"/>","BrainCircuit":"<path d=\"M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z\"/><path d=\"M9 13a4.5 4.5 0 0 0 3-4\"/><path d=\"M6.003 5.125A3 3 0 0 0 6.401 6.5\"/><path d=\"M3.477 10.896a4 4 0 0 1 .585-.396\"/><path d=\"M6 18a4 4 0 0 1-1.967-.516\"/><path d=\"M12 13h4\"/><path d=\"M12 18h6a2 2 0 0 1 2 2v1\"/><path d=\"M12 8h8\"/><path d=\"M16 8V5a2 2 0 0 1 2-2\"/><circle cx=\"16\" cy=\"13\" r=\".5\"/><circle cx=\"18\" cy=\"3\" r=\".5\"/><circle cx=\"20\" cy=\"21\" r=\".5\"/><circle cx=\"20\" cy=\"8\" r=\".5\"/>","ChartSpline":"<path d=\"M3 3v16a2 2 0 0 0 2 2h16\"/><path d=\"M7 16c.5-2 1.5-7 4-7 2 0 2 3 4 3 2.5 0 4.5-5 5-7\"/>","Network":"<rect x=\"16\" y=\"16\" width=\"6\" height=\"6\" rx=\"1\"/><rect x=\"2\" y=\"16\" width=\"6\" height=\"6\" rx=\"1\"/><rect x=\"9\" y=\"2\" width=\"6\" height=\"6\" rx=\"1\"/><path d=\"M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3\"/><path d=\"M12 12V8\"/>","SquarePen":"<path d=\"M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7\"/><path d=\"M18.375 2.625a1 1 0 0 1 3 3l-9.013 9.014a2 2 0 0 1-.853.505l-2.873.84a.5.5 0 0 1-.62-.62l.84-2.873a2 2 0 0 1 .506-.852z\"/>"};
+
+</script><script>
+// Векторная сцена. На узком экране меняется композиция.
+function scene(){
+const pine=(x,y,k,c='#158780')=>`<g transform="translate(${x} ${y}) scale(${k})"><path d="M-3 0v-24h6V0" fill="#225f70"/><path fill="${c}" d="M0-110Q-4-110-24-62h9L-32-37h12l-20 27Q0-3 40-10L20-37h12L15-62h9Q4-110 0-110"/><path fill="#073b65" opacity=".14" d="M0-110V-7l40-3-20-27h12L15-62h9Z"/></g>`;
+const cloud=(x,y,k)=>`<path transform="translate(${x} ${y}) scale(${k})" fill="white" opacity=".88" d="M0 0q1-19 25-18a32 32 0 0 1 61-6q24-8 31 9Q143-16 146 0Z"/>`;
+const star=(x,y,k,c)=>`<path transform="translate(${x} ${y}) scale(${k})" fill="${c}" d="M0-20Q2-2 16 0 2 2 0 20-2 2-16 0-2-2 0-20"/>`;
+return `<svg class="scene" viewBox="0 0 600 660" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Лисёнок с рюкзаком отправляется по тропинке к вершине">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#98d4ff"/><stop offset=".58" stop-color="#e1f6ff"/></linearGradient>
+<linearGradient id="fur" x2=".22" y2="1"><stop stop-color="#ffab31"/><stop offset="1" stop-color="#ff6a17"/></linearGradient>
+<linearGradient id="hill" x2="0" y2="1"><stop stop-color="#8ce5b5"/><stop offset="1" stop-color="#4dc1a0"/></linearGradient>
+</defs>
+<rect width="600" height="660" fill="url(#sky)"/>
+<g class="summit">
+<circle cx="442" cy="147" r="95" fill="#fff" opacity=".22"/><circle cx="442" cy="147" r="77" fill="#ffdf72"/>
+${cloud(232,126,.81)}${cloud(506,182,1.1)}${cloud(-26,205,1.22)}${cloud(125,68,.49)}
+<g stroke="#254571" stroke-width="5" stroke-linecap="round"><path d="M437 189V69"/><circle cx="437" cy="68" r="2"/></g>
+<path fill="#fa5935" d="M440 70c30-17 42 17 83 1l-14 22 17 17c-45 19-53-16-86 2Z"/><path fill="#db4231" d="M481 78q10 40-13 30l12 6q14 6 46-4l-17-17 14-22q-23 9-42 7"/>
+<path fill="#a5cbfb" d="M-50 320 60 214l47 47 101-96 132 147 190-94 95 76v121H-50"/>
+<path fill="#f3fbff" d="m164 207 44-42 56 62-29-8-14 10-19-20-18 17-3-17Z"/>
+<path fill="#7fa8f3" d="M62 406 302 217l27 19 96-85q12-10 23 0l198 226v68Z"/>
+<path fill="#547fe2" d="M438 147 412 249l23 24-37 44 179 56 69 4L448 151Z"/>
+<path fill="#fbfdff" d="m358 210 67-59q12-10 23 0l63 72-37-15-6 15-36-25-24 31-15-25-27 21 9-20Z"/>
+<path fill="#d2eaff" d="m438 147-6 51 36 25 6-15 37 15-63-72Z"/>
+<path fill="#5c98db" d="m-20 260 111-26 135 100 186-63 66 44 150-78v194H-20Z"/>
+<path fill="#3ba5a5" d="M-5 323q127-80 286 3 152 77 337-45v200H-5"/>
+</g>
+<g class="valley">
+<path fill="#53bea6" d="M-20 349Q110 274 283 370 510 229 650 309v450H-20"/>
+<path fill="#a0e8bd" d="M-10 460Q197 359 323 325q130-35 299 47v362H-10Z"/>
+<path fill="#fff3cd" d="M433 275c-97 42 120 31 69 79-39 37-170 27-153 89l-70-8c14-67 227-64 201-98-13-17-134-34-47-62"/>
+${pine(558,355,.84,'#278b89')}${pine(584,356,1.21)}${pine(65,357,.91)}${pine(107,357,.56)}${pine(14,367,1.44,'#257d87')}
+<path fill="#62cea7" d="M-30 332q203 17 404 95 200-61 265-42v291H-30"/>
+<path fill="url(#hill)" d="M-20 407Q206 398 369 469q105-62 275-62v280H-20"/>
+<path fill="#ffedc2" d="M338 392c-85 58 205 41 130 106-45 39-212 40-224 162h262c-84-91 52-118 13-174-43-61-224-28-181-94"/>
+<path fill="#ffda98" d="M498 470c49 53-200 87-195 190h-59c12-122 179-123 224-162q18-17-6-27Z" opacity=".6"/>
+${pine(508,435,.73,'#249784')}${pine(555,438,1.45,'#107b77')}${pine(602,434,1.01,'#146e76')}
+<g fill="none" stroke="#288f7e" stroke-width="5" stroke-linecap="round" opacity=".68">${[[131,394],[411,519],[548,467],[76,445],[108,595],[473,584],[393,377],[287,430],[565,536],[217,629],[35,531]].map(([x,y])=>`<path d="M${x} ${y}l-6-7m12 7 3-10m4 10 5-4"/>`).join('')}</g>
+<g fill="#fffbe0">${[[99,415],[568,503],[103,576],[374,400],[461,625],[536,555],[512,546],[174,619],[453,523],[136,573]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="5"/><circle cx="${x+8}" cy="${y+4}" r="3"/>`).join('')}</g>
+<path fill="#1e9c85" d="M0 477q48 3 50 58 53-8 47 66 43-31 80 59H0M600 517q-45-24-65 66-54-9-56 77h121Z"/>
+<path fill="#137974" d="M0 548q61 8 68 80 36-25 64 32H0M600 580q-35-16-38 49-20-19-47 31h85Z"/></g>
+<g class="fly" fill="none" stroke="#3576db" stroke-width="3.3" stroke-linecap="round"><path stroke-dasharray="6 10" d="M-10 142C62 152 127 92 87 85S58 172 149 130"/>
+<path fill="#fff" stroke="none" d="m142 112 106-40-57 83-15-23Z"/><path fill="#4083ff" stroke="none" d="m166 126 82-54-72 60-10 22Z"/><path stroke="none" fill="#2458c4" d="m166 154 16-13-6-9Z"/></g>
+<g class="fox">
+<ellipse cx="227" cy="573" rx="157" ry="22" fill="#126967" opacity=".21"/>
+<!-- Хвост и рюкзак -->
+<path fill="url(#fur)" d="M203 547C89 599 24 541 36 417c25 35 90 18 105 63q12 40 62 29Z"/>
+<path fill="#fff5da" d="M36 417c19 25 62 23 84 39l-23 12 9 10-34 7 6 11-35 5q-11-33-7-84"/>
+<path fill="#e85717" d="M52 519q31 42 104-2l34 26q-100 49-138-24"/>
+<rect fill="#153d9f" x="125" y="376" width="109" height="146" rx="39" transform="rotate(-10 180 449)"/>
+<rect fill="#2361f4" x="128" y="385" width="71" height="125" rx="29" transform="rotate(-10 160 440)"/>
+<rect fill="#498dff" x="124" y="423" width="52" height="64" rx="17" transform="rotate(-10 145 456)"/>
+<path d="m128 449 43-7" stroke="#113797" stroke-width="5"/><path d="m160 444 2 10" stroke="#ffd14c" stroke-width="5"/>
+<!-- Лапы -->
+<path fill="#ed611a" d="M202 492h51l-35 68-46-21Zm46 4 41-9 37 48-38 28Z"/>
+<path fill="#263454" d="M177 525q-9-1-18 19l-7 19q-4 18 17 18h32q11-1 18-25Zm109 32 33-31q20-13 30 4 8 13-18 34l-21 15Z"/>
+<path fill="url(#fur)" d="M198 368q-14 59-7 126 46 45 114 4 17-18-22-125Z"/>
+<path fill="#fff4dd" d="M268 394q-21 44 12 111l23-7q13-34-22-103Z"/>
+<path d="M183 393q39-27 65 34l-38 75" stroke="#1b4abe" stroke-width="20" fill="none"/>
+<path d="M191 388q35-19 57 39" stroke="#609cff" stroke-width="10" fill="none" stroke-linecap="round"/>
+<path d="M211 426q8 53 54 13m28-27q34 52 66-17" stroke="#f6741b" stroke-width="32" fill="none" stroke-linecap="round"/>
+<g fill="#293451"><ellipse cx="265" cy="439" rx="17" ry="21" transform="rotate(42 265 439)"/><circle cx="359" cy="395" r="18"/><circle cx="345" cy="394" r="8"/></g>
+<path fill="#1544cb" d="M193 374h115l-7 27q-37 26-101 2Z"/><path fill="#347aff" d="M205 383q55 21 103-2l-1 11q-53 33-106 3Z"/>
+<!-- Ушки и мордочка -->
+<g transform="rotate(-8 239 307)">
+<path fill="url(#fur)" d="M138 304Q111 194 129 177q10-11 84 50 35-6 68 4 75-62 84-46 12 26-19 119l17 21-16 3 10 12q-19 47-104 55-95 7-143-66l17-2-20-21Z"/>
+<path fill="#593339" d="M144 267q-17-78-7-70 25 13 54 46Z M302 244q35-35 49-40 3 18-15 65Z"/>
+<path fill="#ffac84" d="m149 258 1-28 33 17Zm163-9 31-25-9 37Z"/>
+<path fill="#fff6e2" d="M111 328q89-29 157 19 37-46 94-22l-15 3 10 12q-21 48-104 55-95 7-142-67Z"/>
+<path fill="#ff8920" d="M210 230q-9-14-26-21 32-4 52 10l-6-15q34 6 45 29Z"/>
+<g fill="#192943"><ellipse cx="219" cy="302" rx="11" ry="17"/><ellipse cx="314" cy="300" rx="10" ry="16"/>
+<path d="M254 335q1-8 18-7t12 10q-12 17-19 12t-11-15"/></g>
+<g fill="white"><circle cx="222" cy="296" r="4"/><circle cx="316" cy="294" r="3.8"/></g>
+<path stroke="#34314a" stroke-width="5" fill="none" stroke-linecap="round" d="M251 355q17 19 38-1M203 271q6-7 16-7m84 0q10-2 16 5"/>
+<g fill="#ff9d7d"><ellipse cx="192" cy="330" rx="16" ry="8"/><ellipse cx="332" cy="324" rx="12" ry="7"/></g>
+</g>
+${star(92,237,1.12,'#fff')}${star(394,308,1,'#ffb320')}${star(409,281,.6,'#fff')}${star(70,357,.72,'#ffdc51')}</g></svg>`
+}
+
+</script>
+<script>
+// Задания для демонстрации. Порядок внутри темы — от простого к сложному.
+// Формат: вопрос | верный вариант | два отвлекающих варианта. Порядок на экране меняется.
+const BANK={
+'Математика':{
+'Вычисления':[
+'Сколько будет 48 : 6 + 7?|15|11|13',
+'Найди 15% от 200.|30|15|45',
+'После скидки 20% цена стала 640 ₽. Сколько товар стоил раньше?|800 ₽|768 ₽|820 ₽',
+'Чему равен log₂ 32 − log₂ 4?|3|7|4'],
+'Уравнения':[
+'Реши уравнение x + 17 = 42.|25|59|15',
+'Найди x, если 3(x − 2) = 15.|7|3|5',
+'Найди больший корень уравнения x² − 5x + 6 = 0.|3|2|6',
+'Реши уравнение 3⁽²ˣ⁻¹⁾ = 27.|2|3|1'],
+'Геометрия':[
+'Найди периметр квадрата со стороной 6 см.|24 см|36 см|12 см',
+'Площадь треугольника с основанием 8 и высотой к нему 5 равна…|20|40|13',
+'Катеты равны 6 и 8. Найди гипотенузу.|10|14|12',
+'Радиус шара увеличили в 3 раза. Как изменился объём?|Вырос в 27 раз|Вырос в 9 раз|Вырос в 3 раза'],
+'Зависимости':[
+'За 3 ручки заплатили 90 ₽. Сколько стоят 5 таких ручек?|150 ₽|180 ₽|120 ₽',
+'Если y = 2x − 1, найди y при x = 4.|7|9|6',
+'В какой точке график y = 3x − 6 пересекает ось x?|(2, 0)|(0, −6)|(−2, 0)',
+'Чему равна производная f(x) = x³ − 2x в точке 2?|10|4|12']},
+'Русский язык':{
+'Орфография':[
+'В каком слове нужна буква «а»?|Тр…ва|В…да|Г…ра',
+'Какое слово написано верно?|Расписание|Разписание|Рассписание',
+'Где пишется НН?|Стекля…ый|Кожа…ый|Ю…ый',
+'В каком случае «не» пишется слитно?|(Не)дописанная работа|Работа (не)дописана|(Не)дописанная мною работа'],
+'Пунктуация':[
+'Где нужна запятая?|Привет… Маша!|Я люблю… музыку.|Мама… читает.',
+'Какое предложение написано верно?|Я знаю, что успею.|Я, знаю что успею.|Я знаю что, успею.',
+'Какой оборот обычно обособляется независимо от позиции?|Деепричастный|Любой причастный|Любой сравнительный',
+'Какой знак нужен в бессоюзном предложении со значением причины? «Я остановился … впереди был обрыв».|Двоеточие|Запятая|Точка с запятой'],
+'Грамматика':[
+'Найди глагол.|Светить|Свет|Светлый',
+'Какой падеж в сочетании «к другу»?|Дательный|Родительный|Творительный',
+'Найди ошибку.|Более лучший|Гораздо лучше|Самый удачный',
+'Где нарушена связь слов?|Согласно приказа|Вопреки прогнозу|По окончании урока'],
+'Лексика':[
+'Подбери синоним к слову «смелый».|Храбрый|Хмурый|Тихий',
+'Что значит «бить баклуши»?|Бездельничать|Трудиться|Спорить',
+'Какая пара состоит из паронимов?|Эффектный и эффективный|Жара и холод|Грустный и печальный',
+'Выбери сочетание без речевой избыточности.|Памятный день|Памятный сувенир|Главная суть']},
+'Физика':{
+'Механика':[
+'В чём измеряют силу?|Ньютоны|Джоули|Ватты',
+'Тело прошло 120 м за 20 с. Найди среднюю путевую скорость.|6 м/с|60 м/с|24 м/с',
+'Равнодействующая равна 12 Н, масса 3 кг. Чему равно ускорение?|4 м/с²|36 м/с²|9 м/с²',
+'Как изменится кинетическая энергия тела при удвоении скорости?|Вырастет в 4 раза|Удвоится|Не изменится'],
+'Теплота':[
+'Как называется переход льда в воду?|Плавление|Конденсация|Кипение',
+'Чем передаётся тепло от Солнца через вакуум?|Излучением|Теплопроводностью|Конвекцией',
+'При плавлении чистого льда при постоянном давлении температура…|Постоянна|Повышается|Понижается',
+'Газ получил 500 Дж теплоты и совершил работу 180 Дж. Найди изменение внутренней энергии.|320 Дж|680 Дж|−320 Дж'],
+'Электричество':[
+'Единица силы тока — это…|Ампер|Ом|Вольт',
+'Каким прибором измеряют напряжение?|Вольтметр|Амперметр|Барометр',
+'Напряжение 12 В, сопротивление 4 Ом. Найди ток.|3 А|48 А|8 А',
+'Два резистора по 6 Ом подключены параллельно. Найди общее сопротивление.|3 Ом|12 Ом|6 Ом'],
+'Оптика':[
+'Что даёт свет само по себе?|Солнце|Луна|Зеркало',
+'В однородной прозрачной среде свет распространяется…|Прямолинейно|По окружности|По параболе',
+'Угол падения света 35°. Чему равен угол отражения?|35°|55°|70°',
+'Собирающая линза в воздухе имеет фокусное расстояние 25 см. Найди оптическую силу.|4 дптр|0,25 дптр|25 дптр']},
+'Информатика':{
+'Кодирование':[
+'Сколько бит в байте?|8|10|16','Чему равно двоичное 101 в десятичной системе?|5|6|3',
+'Сколько разных кодов длиной 5 бит существует?|32|25|16','Для палитры из 65 цветов нужно минимум…|7 бит на пиксель|6 бит на пиксель|8 бит на пиксель'],
+'Алгоритмы':[
+'Что повторяет действия?|Цикл|Переменная|Ввод','К x = 1 трижды прибавили 4. Итог?|13|12|9',
+'Чему равно 17 % 5 в Python?|2|3|4','Сколько раз выполнится тело цикла for i in range(2, 12, 3)?|4|3|5'],
+'Логика':[
+'Отрицание «истина» — это…|Ложь|Истина|Неизвестно','Когда A И B истинно?|Оба истинны|Только A истинно|Оба ложны',
+'Если A = 0, B = 1, то НЕ A И B равно…|1|0|2','Чему эквивалентно НЕ (A И B)?|НЕ A ИЛИ НЕ B|НЕ A И НЕ B|A ИЛИ B'],
+'Данные':[
+'Строка таблицы идёт…|Горизонтально|Вертикально|По диагонали','Адрес ячейки третьей строки столбца B — это…|B3|3B|C2',
+'Что вернёт СРЗНАЧ для 2, 5, 8?|5|15|3','Какое условие SQL оставит строки, где x от 2 до 7 включительно?|x BETWEEN 2 AND 7|x > 2 AND x < 7|x = 2 OR x = 7']},
+'Обществознание':{
+'Экономика':[
+'Что относится к потребностям человека?|Питание|Монета|Магазин','Что такое прибыль?|Выручка за вычетом затрат|Все расходы|Вся выручка',
+'Как называется устойчивый рост общего уровня цен?|Инфляция|Конкуренция|Дефляция','Что относится к постоянным издержкам при неизменном договоре?|Фиксированная аренда|Сырьё|Сдельная оплата'],
+'Общество':[
+'Какая группа обычно является малой?|Семья|Народ|Население города','Усвоение общественных норм — это…|Социализация|Миграция|Урбанизация',
+'Пример вертикальной мобильности — это…|Повышение в должности|Смена адреса|Переезд без смены статуса','Как называется деление общества на иерархические слои?|Стратификация|Интеграция|Коммуникация'],
+'Политика':[
+'Кто участвует в выборах, голосуя?|Избиратель|Только кандидат|Только депутат','Что относится к признакам государства?|Суверенитет|Единое увлечение|Одинаковые доходы',
+'Парламент обычно представляет какую ветвь власти?|Законодательную|Судебную|Исполнительную','Какой признак отличает федерацию от унитарного государства?|Субъекты обладают политической автономией|Есть парламент|Есть столица'],
+'Культура':[
+'Что относится к искусству?|Живопись|Транспорт|Торговля','Что отличает науку?|Проверяемость выводов|Опора только на веру|Художественный вымысел',
+'Что относится к народной культуре?|Сказка без известного автора|Авторская опера|Рекламный ролик','Какую функцию образования иллюстрирует передача традиций?|Культурную|Производственную|Фискальную']},
+'Английский язык':{
+'Времена':[
+'She … to school every day.|goes|go|going','We … a film yesterday.|watched|watch|have watched',
+'I … here since 2020.|have lived|live|am living','By the time I arrived, the train … .|had left|leaves|has left'],
+'Лексика':[
+'Как перевести «яблоко»?|Apple|Pear|Peach','Выбери антоним к expensive.|Cheap|Large|Busy','Choose the correct phrase.|Make a decision|Do a decision|Give a decision','She decided to put … the meeting until Friday.|off|out|up'],
+'Предлоги':[
+'The book is … the table. Книга на столе.|on|under|behind','We meet … Monday.|on|in|at','I am interested … art.|in|on|to','She insisted … paying for lunch.|on|to|of'],
+'Синтаксис':[
+'Выбери правильный порядок слов.|I like music.|Like I music.|Music I like do.','… you speak English?|Do|Does|Are','If it rains tomorrow, we … home.|will stay|would stay|stayed','If I had known, I … you.|would have called|would call|will call']},
+'История':{
+'Хронология':[
+'Какой век обозначает V?|Пятый|Четвёртый|Десятый','К какому веку относится 988 год?|X|IX|XI',
+'Что произошло раньше?|Ледовое побоище|Куликовская битва|Стояние на Угре','Что произошло позже остальных событий?|Создание Государственной думы в России|Земская реформа Александра II|Отмена крепостного права'],
+'Личности':[
+'Кто правил в Древнем Египте?|Фараон|Сенатор|Царь Спарты','Кто крестил Русь?|Владимир Святославич|Рюрик|Иван III',
+'Кто основал Санкт-Петербург?|Пётр I|Иван IV|Павел I','С чьим правлением связаны Великие реформы XIX века?|Александр II|Николай I|Александр III'],
+'Понятия':[
+'Кто изучает прошлое по находкам в земле?|Археолог|Астроном|Геолог','Как называли народное собрание в Новгороде?|Вече|Сенат|Коллегия',
+'Что такое барщина?|Работа крестьянина на земле помещика|Денежный налог в казну|Военная служба','Как называлась политика, начатая в 1921 году в Советской России?|НЭП|Военный коммунизм|Перестройка'],
+'Источники':[
+'Что относится к письменным источникам?|Письмо|Монета без надписи|Каменный топор','Как называется запись событий по годам?|Летопись|Былина|Легенда',
+'Что из перечисленного является сводом законов?|Соборное уложение|Домострой|Повесть временных лет','Какой документ связан с 1825 годом и движением декабристов?|«Русская правда» Пестеля|Манифест 17 октября|Табель о рангах']},
+'Биология':{
+'Клетка':[
+'Из чего состоят все растения?|Из клеток|Из атомов только углерода|Из вирусов','Что хранит основную часть ДНК в клетке растения?|Ядро|Вакуоль|Стенка',
+'Где идёт фотосинтез у растений?|В хлоропластах|В рибосомах|В ядре','При каком делении вдвое уменьшается число хромосом у дочерних клеток?|Мейоз|Митоз|Бинарное деление бактерии'],
+'Растения':[
+'Какой орган поглощает воду из почвы?|Корень|Цветок|Плод','Что выделяется при фотосинтезе у растений?|Кислород|Азот|Водород',
+'Какая ткань проводит воду от корней к листьям?|Ксилема|Флоэма|Пробка','Что образуется из семязачатка у цветковых после оплодотворения?|Семя|Плод целиком|Тычинка'],
+'Организм':[
+'Чем дышат рыбы в воде в большинстве случаев?|Жабрами|Лёгкими|Трахеями','Какой орган перекачивает кровь человека?|Сердце|Печень|Желудок',
+'Что переносит основную часть кислорода в крови?|Эритроциты|Тромбоциты|Лейкоциты','Где начинается большой круг кровообращения человека?|В левом желудочке|В правом желудочке|В левом предсердии'],
+'Экология':[
+'Кто питается растениями?|Заяц|Рысь|Орёл','Что начинает пастбищную цепь питания?|Зелёное растение|Хищник|Гриб',
+'Кто относится к редуцентам?|Бактерии гниения|Мхи|Кузнечики','Если передаётся 10% энергии, сколько получит третий уровень от 1000 кДж первого?|10 кДж|100 кДж|1 кДж']},
+'Химия':{
+'Строение атома':[
+'Какой символ у кислорода?|O|K|C','Чему равен заряд электрона в элементарных единицах?|−1|+1|0',
+'Сколько протонов у атома с порядковым номером 11?|11|12|22','Сколько электронов в ионе Al³⁺, если у алюминия 13 протонов?|10|16|13'],
+'Формулы':[
+'Формула воды — это…|H₂O|O₂|H₂','Сколько атомов кислорода в молекуле CO₂?|2|1|3',
+'Определи степень окисления серы в SO₃.|+6|+4|−2','В каком веществе массовая доля кислорода выше? Используй H = 1, C = 12, O = 16.|H₂O|CO₂|CO'],
+'Реакции':[
+'Какой процесс является химическим?|Ржавление|Плавление|Испарение','Что сохраняется в закрытой системе при химической реакции?|Общая масса|Цвет|Число молекул',
+'Укажи коэффициент перед H₂ в уравнении …H₂ + O₂ → 2H₂O.|2|1|4','Сколько моль воды получится при полном сгорании 2 моль метана?|4|2|1'],
+'Классы веществ':[
+'Какое вещество является простым?|O₂|H₂O|CO₂','Какое вещество является кислотой?|HCl|NaOH|NaCl',
+'Какое вещество относится к солям?|CaCO₃|H₂SO₄|CaO','Какой оксид амфотерный?|Al₂O₃|Na₂O|SO₃']},
+'География':{
+'Карта':[
+'Какое направление обычно находится вверху карты?|Север|Юг|Запад','Что измеряют от экватора в градусах?|Широту|Долготу|Высоту',
+'При масштабе 1 : 100 000 один сантиметр — это…|1 км|10 км|100 м','На карте 1 : 2 500 000 расстояние 6 см. Сколько это на местности?|150 км|15 км|1500 км'],
+'Климат':[
+'Чем измеряют температуру?|Термометром|Барометром|Компасом','Какой прибор измеряет атмосферное давление?|Барометр|Осадкомер|Флюгер',
+'Где обычно меньше годовая амплитуда температур на одной широте?|На берегу океана|В глубине материка|В пустыне в центре материка','Средняя температура января −12 °C, июля +19 °C. Найди разность.|31 °C|7 °C|19 °C'],
+'Природа':[
+'Какой океан самый большой?|Тихий|Атлантический|Индийский','Как называется начало реки?|Исток|Устье|Приток',
+'Какая река впадает в Каспийское море?|Волга|Обь|Амур','Высота истока 750 м, устья 150 м, длина 300 км. Найди уклон.|2 м/км|3 м/км|0,5 м/км'],
+'Население':[
+'Какая страна находится в Южной Америке?|Бразилия|Канада|Япония','Столица Австралии — это…|Канберра|Сидней|Мельбурн',
+'Рост доли городского населения называют…|Урбанизацией|Эмиграцией|Рождаемостью','В регионе родилось 18 тыс., умерло 12 тыс. человек. Найди естественный прирост.|6 тыс.|30 тыс.|−6 тыс.']},
+'Литература':{
+'Авторы':[
+'Кто написал «Сказку о рыбаке и рыбке»?|А. Пушкин|Л. Толстой|Н. Гоголь','Кто автор стихотворения «Бородино»?|М. Лермонтов|А. Фет|А. Пушкин',
+'Кто написал комедию «Ревизор»?|Н. Гоголь|А. Грибоедов|И. Тургенев','Кто написал роман «Обломов»?|И. Гончаров|Ф. Достоевский|И. Бунин'],
+'Жанры':[
+'Где часто встречается мораль и говорят животные?|В басне|В оде|В элегии','Какой жанр предназначен для постановки на сцене?|Комедия|Повесть|Былина',
+'Как определён жанр «Евгения Онегина»?|Роман в стихах|Поэма|Баллада','Как сам Гоголь обозначил жанр «Мёртвых душ»?|Поэма|Комедия|Повесть'],
+'Герои':[
+'Кого искала Герда в «Снежной королеве»?|Кая|Ивана|Буратино','В чьём доме жил пёс Шарик в «Собачьем сердце»?|Профессора Преображенского|Обломова|Чацкого',
+'Кто главный герой «Капитанской дочки»?|Пётр Гринёв|Евгений Онегин|Максим Максимыч','В каком романе встречается Базаров?|«Отцы и дети»|«Война и мир»|«Идиот»'],
+'Приёмы':[
+'Какой приём в выражении «лёгкий, как перо»?|Сравнение|Гипербола|Повтор','Какой приём в выражении «ветер шепчет»?|Олицетворение|Литота|Антитеза',
+'Что такое намеренное преувеличение?|Гипербола|Эпитет|Аллегория','Как называется повтор в начале соседних строк?|Анафора|Эпифора|Инверсия']}
+};
+// Два задания на каждую тему, два первых составляют экспресс-проверку.
+function tasks(s){
+ const bank=BANK[s.subject], topics=Object.keys(bank);
+ const start=s.grade>=10?2:s.grade>=7?1:0;
+ return Array.from({length:8},(_,i)=>{
+   const topic=topics[i%4], n=start+Math.floor(i/4);
+   const [q,...options]=bank[topic][n].split('|');
+   const correct=(i*i+2*i+q.length+s.grade)%3;
+   options.splice(correct,0,options.shift());
+   return {q,topic,options,correct,index:i};
+ });
+}
+
+</script><script>
+const HOURS=['До 2 часов','2–4 часа','4–6 часов','6–10 часов','Более 10 часов','Пока не определился'];
+const PREP=['Занимаюсь самостоятельно','Занимаюсь с репетитором','Обучаюсь в онлайн-школе','Хожу на дополнительные занятия','Смотрю бесплатные вебинары','Пока не готовлюсь','Другое'];
+const SCHOOL=['Подтянуть оценки','Закрыть пробелы в знаниях','Уверенно понимать предмет','Получать пятёрки','Изучать предмет углублённо'];
+const LEVELS=['Только начинаю','Знаю основы','Решаю типовые задачи','Беру сложные задания'];
+const CONF=['Сложно','С подсказкой','Самостоятельно','Уверенно'];
+const UNKNOWN='Пока не знаю';
+const MODES=g=>[...(g>=10?['ЕГЭ']:g>=8?['ОГЭ']:[]),'Школьная программа'].filter(mode=>available(g,mode).length);
+function sessionId(){
+ if(crypto.randomUUID)return crypto.randomUUID();
+ const bytes=crypto.getRandomValues(new Uint8Array(16));
+ bytes[6]=(bytes[6]&15)|64;
+ bytes[8]=(bytes[8]&63)|128;
+ return [...bytes].map((x,i)=>([4,6,8,10].includes(i)?'-':'')+x.toString(16).padStart(2,'0')).join('');
+}
+const isMathExam=x=>x.mode==='ЕГЭ'&&x.subject==='Математика';
+const isBasic=x=>isMathExam(x)&&x.track==='Базовая';
+const fresh=()=>({version:1,id:sessionId(),step:'home',prep:[],confidence:{},answers:{},trial:'idle',cursor:2,products:[]});
+function change(s,key,v){
+ if(s[key]===v)return;
+ if(key==='grade'){
+   if(!available(v).includes(s.subject))change(s,'subject',null);
+   s.grade=v;s.examDate=null;
+   if(!MODES(v).includes(s.mode))change(s,'mode',MODES(v)[0]);
+   s.trial='idle';s.answers={};s.deadline=null;s.cursor=2;
+ }
+ if(key==='track'){
+   s.current=null;s.goal=null;
+ }
+ if(key==='subject'){
+   if(s.mode==='ЕГЭ'&&(s.subject==='Математика'||v==='Математика'))s.goal=null;
+   s.track=null;
+   Object.assign(s,{current:null,examDate:null,level:null,confidence:{},answers:{},trial:'idle',cursor:2,deadline:null});
+ }
+ if(key==='mode'){
+   Object.assign(s,{current:null,goal:null,examDate:null,track:null});
+   if(s.subject&&!available(s.grade,v).includes(s.subject))change(s,'subject',null);
+ }
+ s[key]=v;
+}
+function togglePrep(s,i){
+ s.prep=s.prep.includes(i)?s.prep.filter(k=>k!==i):i===5?[5]:[...s.prep.filter(k=>k!==5),i];
+}
+function diagnose(s){
+ const quiz=tasks(s), completed=s.trial==='done', list=quiz.slice(0,completed?8:2);
+ const answers=list.map(t=>({question:t.q,topic:t.topic,answer:t.options[s.answers[t.index]]??null,correct:s.answers[t.index]===t.correct}));
+ const target=s.goal===UNKNOWN?null:isBasic(s)?(s.goal-1)*25:s.mode==='ЕГЭ'?s.goal>=90?100:s.goal>=70?75:50:s.mode==='ОГЭ'?(s.goal-1)*25:[50,50,75,100,100][SCHOOL.indexOf(s.goal)];
+ const topics=Object.keys(BANK[s.subject]).map(name=>{
+   const a=answers.filter(x=>x.topic===name&&x.answer!=null),correct=a.filter(x=>x.correct).length;
+   const self=s.confidence[name]*25;
+   return {name,self,correct,count:a.length,value:Math.round((self+correct*200)/(2*a.length+1)),target};
+ });
+ const order=[...topics].sort((a,b)=>a.value-b.value);
+ const strong=order.filter(t=>t.value>=70&&t.correct>0).reverse().map(t=>t.name);
+ const weak=order.filter(t=>t.value<60||t.correct<t.count).map(t=>t.name);
+ const avg=topics.reduce((a,t)=>a+t.value,0)/4;
+ const level=avg<45?'Начальный':avg<70?'Базовый':avg<90?'Уверенный':'Продвинутый';
+ const sum=a=>a.reduce((n,x)=>n+Number(x.correct),0);
+ return {grade:s.grade,subject:s.subject,exam:s.mode,...(isMathExam(s)?{math_track:s.track||'Профильная'}:{}),current_score:typeof s.current==='number'?s.current:null,
+   target_score:typeof s.goal==='number'?s.goal:null,goal:s.goal,hours_per_week:HOURS[s.hours],
+   current_preparation:s.prep.map(i=>PREP[i]),
+   ...(examPath(s)?{exam_date:s.examDate||null,weekly_minutes:s.minutes||null,obstacles:(s.barriers||[]).map(i=>BARRIERS[i])}:{}),
+   scoring:{level,self_assessment:LEVELS[s.level],strong_topics:strong,weak_topics:weak,topics,answers:answers.slice(0,2),correct:sum(answers.slice(0,2))},
+   trial_exam:{completed,score:completed?sum(answers.slice(2)):null,total:completed?6:0,answers:answers.slice(2),
+     topics:completed?topics.map(t=>{let a=answers.slice(2).filter(x=>x.topic===t.name);return {name:t.name,correct:sum(a),answered:a.filter(x=>x.answer!=null).length,total:a.length}}):[]}};
+}
+function planFor(s,d){
+ const {topics,strong_topics:strong,weak_topics:weak}=d.scoring;
+ const [first,second]=[...topics].sort((a,b)=>a.value-b.value).map(t=>'«'+t.name+'»');
+ const [days,min]=[[3,30],[4,45],[5,60],[6,80],[6,105],[3,30]][s.hours],load=days+' × '+min+' мин в неделю';
+ const exam=s.mode!=='Школьная программа',goal=exam?s.mode:'контрольной';
+ const routine=s.prep.includes(1)?'Покажи непонятные шаги репетитору.':s.prep.includes(2)||s.prep.includes(3)?'Возьми примеры с последних занятий.':s.prep.includes(4)?'После вебинара реши один пример без видео.':'Запиши, на каком шаге возник вопрос.';
+ const opening=strong.length?'В теме «'+strong[0]+'» уже есть верное решение и хорошая опора для следующего шага.':topics.some(t=>t.correct)?'Есть верные ответы по теме «'+topics.find(t=>t.correct).name+'». Закрепи этот навык.':'Начни с коротких примеров, где можно проверить каждый шаг.';
+ const challenge=s.goal===UNKNOWN?'Сначала выбери измеримую цель, например решить три задания без подсказок.':s.mode==='ЕГЭ'&&s.goal>=85||s.mode==='ОГЭ'&&s.goal===5||s.goal===SCHOOL[4]?'Раз в неделю добавляй одно задание повышенной сложности и записывай решение целиком.':s.current!=null&&typeof s.current==='number'&&typeof s.goal==='number'&&s.current>=s.goal?'Твой последний результат уже на уровне цели. Повтори проверку, чтобы оценить стабильность.':'На первой неделе закрепи типовые задания.';
+ const advice=opening+' '+(weak.length?'Сначала разберись с темой '+first+'. Если пропустить базовые шаги, на сложные задания уйдёт больше времени.':'Попробуй более сложный пример по теме '+first+'. Без повторения легко забыть детали.')+' '+routine+' '+challenge;
+ const practice=Math.round(min*.6),theory=Math.round(min*.2);
+ const time=(s.hours===5?'Попробуй для начала такой ритм. ':'')+load+'. За одно занятие выдели '+theory+' мин на теорию, '+practice+' мин на задачи и '+(min-theory-practice)+' мин на разбор ошибок.';
+ const stages=[
+ [weak.length?'Закрыть пробелы':'Проверить основы','Начни с темы '+first+'. Разбери один пример по шагам и повтори без подсказок.','Можешь объяснить ход решения своими словами.'],
+ ['Разобрать следующую тему','Перейди к теме '+second+'. Сопоставь два разных задания и выпиши, что в них общего. '+routine,'Знаешь, какой способ выбрать и почему.'],
+ ['Закрепить на практике','Чередуй задания из тем '+first+' и '+second+'. Возвращайся к ошибкам через день.','Решаешь два похожих примера подряд самостоятельно.'],
+ [exam?'Освоить формат '+goal:'Подготовиться к контрольной','Собери небольшой вариант '+(exam?'в формате '+goal:'по школьной программе')+'. Реши его за один подход и отметь, где понадобилось больше времени.','Знаешь, на каких заданиях теряешь время.'],
+ ['Сверить результат с целью','Через неделю повтори проверку на новых заданиях. Сравни ошибки с первым разбором и выбери следующую тему.','Видишь прогресс по каждой теме и можешь изменить план.']
+ ];
+ return {advice,time,stages,load};
+}
+
+</script><script>
+const PUBLIC_CATALOG=[{"id":"17204","title":"Курс по математике с Мишей Будулом для 8 класса","format":"Онлайн и в записи","teacher":"Миша Будул","duration":"9 месяцев","url":"https://foxford.ru/courses/17204/landing","grades":[8],"grade":8,"subject":"Математика","kind":"course","exams":["Школьная программа"],"minutes_per_week":120,"workload":"120 мин в неделю без домашнего задания","sessions":"32 занятия","cart":null,"modules":[{"title":"Рациональные выражения. Четырёхугольники","lessons":["Рациональные числа"]},{"title":"Степени. Корни. Площади","lessons":["Степень с целым показателем и стандартный вид числа"]},{"title":"Квадратные уравнения. Дробно-рациональные","lessons":[]}]},{"id":"17203","title":"Курс по русскому языку с Вероникой Авраменко для 8 класса","format":"Онлайн и в записи","teacher":"Вероника Авраменко","duration":"9 месяцев","url":"https://foxford.ru/courses/17203/landing","grades":[8],"grade":8,"subject":"Русский язык","kind":"course","exams":["Школьная программа"],"minutes_per_week":120,"workload":"120 мин в неделю без домашнего задания","sessions":"34 занятия","cart":null,"modules":[{"title":"Повторение изученного в 7-ом классе","lessons":["Пробный вариант в формате ВПР № 1"]},{"title":"Текст. Функциональные разновидности языка. Культура речи","lessons":[]}]},{"id":"17406","title":"Школьная химия для 8 класса","format":"В записи","teacher":"Федор Жуков","duration":"60 занятий","url":"https://foxford.ru/courses/17406/landing","grades":[8],"grade":8,"subject":"Химия","kind":"course","exams":["Школьная программа"],"cart":null,"modules":[]},{"id":"10203","title":"Грамматика английского языка базового уровня","format":"В записи","teacher":"Ирина Ганина","duration":"25 занятий","url":"https://foxford.ru/courses/10203/landing","grades":[5,6,7,8],"grade":5,"subject":"Английский язык","kind":"course","exams":["Школьная программа"],"cart":null,"modules":[]},{"id":"9605","title":"Курс Елены Алексеевой: занимательная физика для 7–9 классов","format":"В записи","teacher":"Елена Алексеева","duration":"20 занятий","url":"https://foxford.ru/courses/9605/landing","grades":[7,8,9],"grade":7,"subject":"Физика","kind":"course","exams":["Школьная программа"],"cart":null,"modules":[]},{"id":"14155","title":"5 сложных тем по геометрии для 7-8 класса","format":"В записи","teacher":"Нина Максимова","duration":"5 занятий","url":"https://foxford.ru/courses/14155/landing","grades":[7,8],"grade":7,"subject":"Математика","kind":"course","exams":["Школьная программа"],"cart":null,"modules":[]},{"id":"14154","title":"5 сложных тем по алгебре для 7-8 класса","format":"В записи","teacher":"Илья Поляков","duration":"5 занятий","url":"https://foxford.ru/courses/14154/landing","grades":[7,8],"grade":7,"subject":"Математика","kind":"course","exams":["Школьная программа"],"cart":null,"modules":[]},{"id":"17208","title":"Курс по русскому языку с Дашей Ильичёвой для 9 класса (ОГЭ 2027)","format":"Онлайн и в записи","teacher":"Даша Ильичёва","duration":"9 месяцев","url":"https://foxford.ru/courses/17208/landing","grades":[9],"grade":9,"subject":"Русский язык","kind":"course","exams":["ОГЭ"],"workload":"2 раза в неделю","sessions":"71 занятие","cart":null,"modules":[{"title":"Орфография. Изложение и сочинение","lessons":["Пробный вариант ОГЭ-2027 № 1"]},{"title":"Синтаксис и пунктуация. Изложение и сочинение","lessons":[]}]},{"id":"17206","title":"Авторский курс по математике с Борисом Трушиным для 9 класса (ОГЭ 2027)","format":"Онлайн и в записи","teacher":"Борис Трушин","duration":"9 месяцев","url":"https://foxford.ru/courses/17206/landing","grades":[9],"grade":9,"subject":"Математика","kind":"course","exams":["ОГЭ"],"workload":"1 раз в неделю","sessions":"30 занятий","cart":null,"modules":[{"title":"Числа. Степени и корни","lessons":["Рациональные числа (Задание 6)"]},{"title":"Выражения. Уравнения. Неравенства","lessons":["Преобразование выражений (Задания 6, 8 и 12)"]},{"title":"Геометрия","lessons":[]}]},{"id":"17212","title":"Авторский курс по физике с Михаилом Пенкиным для 9 класса (ОГЭ 2027)","format":"Онлайн и в записи","teacher":"Михаил Пенкин","duration":"10 месяцев","url":"https://foxford.ru/courses/17212/landing","grades":[9],"grade":9,"subject":"Физика","kind":"course","exams":["ОГЭ"],"workload":"1 раз в неделю","sessions":"43 занятия","cart":null,"modules":[{"title":"Основы статики и гидростатики","lessons":["Вводное занятие. Масса. Плотность. Измерения в физике"]},{"title":"Введение в тепловые явления","lessons":["Гидростатика: динамометр, вес тела, взвешивание"]}]},{"id":"17215","title":"Курс по обществознанию с Полиной Кузнецовой для 9 класса (ОГЭ 2027)","format":"Онлайн и в записи","teacher":"Полина Кузнецова","duration":"9 месяцев","url":"https://foxford.ru/courses/17215/landing","grades":[9],"grade":9,"subject":"Обществознание","kind":"course","exams":["ОГЭ"],"workload":"2 раза в неделю","sessions":"60 занятий","cart":null,"modules":[{"title":"Общество, в котором мы живем","lessons":["Общество"]},{"title":"Человек в мире культуры","lessons":["Духовная культура"]},{"title":"Человек в экономических отношениях","lessons":["Экономика и экономическая наука"]}]},{"id":"17257","title":"Курс по информатике с Сергеем Горбачевым для 9 класса (ОГЭ 2027)","format":"Онлайн и в записи","teacher":"Сергей Горбачёв","duration":"8 месяцев","url":"https://foxford.ru/courses/17257/landing","grades":[9],"grade":9,"subject":"Информатика","kind":"course","exams":["ОГЭ"],"workload":"1 раз в неделю","sessions":"33 занятия","cart":null,"modules":[{"title":"Модуль 1. Получаем легкие баллы","lessons":["Количественные параметры инф. объектов, №1"]},{"title":"Модуль 2. Алгебра логики и графы","lessons":[]}]},{"id":"17207","title":"Курс по математике с Мишей Будулом для 9 класса (ОГЭ 2027)","format":"Онлайн и в записи","teacher":"Миша Будул","duration":"9 месяцев","url":"https://foxford.ru/courses/17207/landing","grades":[9],"grade":9,"subject":"Математика","kind":"course","exams":["ОГЭ"],"workload":"2 раза в неделю","sessions":"60 занятий","cart":null,"modules":[{"title":"Алгебра 1.0","lessons":["Числа и вычисления: действия в столбик и обыкновенные дроби"]},{"title":"Геометрия + Неравенства","lessons":["Геометрия треугольника: нахождение элементов треугольника"]}]},{"id":"17217","title":"Курс по биологии с Лерой Луканцевой для 9 класса (ОГЭ 2027)","format":"Онлайн и в записи","teacher":"Лера Луканцева","duration":"9 месяцев","url":"https://foxford.ru/courses/17217/landing","grades":[9],"grade":9,"subject":"Биология","kind":"course","exams":["ОГЭ"],"workload":"2 раза в неделю","sessions":"60 занятий","cart":null,"modules":[{"title":"Основы биологии","lessons":["Биология как наука. Признаки живых организмов"]},{"title":"Ботаника","lessons":["Особенности царства Растения. Ткани растений. Систематика растений"]},{"title":"Зоология","lessons":[]}]},{"id":"17210","title":"Подготовка к итоговому собеседованию с Дашей Ильичёвой для 9 класса (ОГЭ 2027)","format":"Прямой эфир","teacher":"Даша Ильичёва","duration":"24 дня","url":"https://foxford.ru/courses/17210/landing","grades":[9],"grade":9,"subject":"Русский язык","kind":"course","exams":["ОГЭ"],"sessions":"8 занятий","cart":null,"modules":[{"title":"Итоговое собеседование","lessons":["Месяц до итогового собеседования: как успеть подготовиться и получить зачет"]}]},{"id":"17209","title":"Курс по русскому языку с Вероникой Авраменко для 9 класса (ОГЭ 2027)","format":"Онлайн и в записи","teacher":"Вероника Авраменко","duration":"9 месяцев","url":"https://foxford.ru/courses/17209/landing","grades":[9],"grade":9,"subject":"Русский язык","kind":"course","exams":["ОГЭ"],"workload":"2 раза в неделю","sessions":"64 занятия","cart":null,"modules":[{"title":"Орфография. Изложение и сочинение","lessons":["Пробный вариант ОГЭ № 1"]}]},{"id":"17221","title":"Курс по английскому языку с Викторией Симаковой для 9 класса (ОГЭ 2027)","format":"Онлайн и в записи","teacher":"Виктория Симакова","duration":"9 месяцев","url":"https://foxford.ru/courses/17221/landing","grades":[9],"grade":9,"subject":"Английский язык","kind":"course","exams":["ОГЭ"],"workload":"2 раза в неделю","sessions":"60 занятий","cart":null,"modules":[{"title":"Everyday life","lessons":["ОГЭ-2027 по английскому языку на 5: что нужно знать об экзамене и как к нему готовиться"]},{"title":"Leisure time","lessons":[]}]},{"id":"17219","title":"Курс по истории с Елизаветой Куликовой для 9 класса (ОГЭ 2027)","format":"Онлайн и в записи","teacher":"Елизавета Куликова","duration":"8 месяцев","url":"https://foxford.ru/courses/17219/landing","grades":[9],"grade":9,"subject":"История","kind":"course","exams":["ОГЭ"],"sessions":"62 занятия","cart":null,"modules":[{"title":"История Древнего мира и Средних веков. История России в IX - начале XVI вв.","lessons":[]}]},{"id":"17218","title":"Курс по химии \"Химия на опыте\" с Александром Чорбу для 9 класса (ОГЭ 2027)","format":"Онлайн и в записи","teacher":"Александр Чорбу","duration":"9 месяцев","url":"https://foxford.ru/courses/17218/landing","grades":[9],"grade":9,"subject":"Химия","kind":"course","exams":["ОГЭ"],"workload":"2 раза в неделю","sessions":"72 занятия","cart":null,"modules":[{"title":"Предмет химии. Строение атома","lessons":["Чистые вещества и смеси. Способы разделения смесей"]}]},{"id":"17223","title":"Курс по химии с Тимой Рудневым для 9 класса (ОГЭ 2027)","format":"Онлайн и в записи","teacher":"Тима Руднев","duration":"9 месяцев","url":"https://foxford.ru/courses/17223/landing","grades":[9],"grade":9,"subject":"Химия","kind":"course","exams":["ОГЭ"],"workload":"2 раза в неделю","sessions":"59 занятий","cart":null,"modules":[{"title":"Предмет химии. Строение атома","lessons":["Чистые вещества и смеси. Способы разделения смесей"]}]},{"id":"17240","title":"Курс по географии с Владом Сафьяновым для 9 класса (ОГЭ 2027)","format":"Онлайн и в записи","teacher":"Влад Сафьянов","duration":"8 месяцев","url":"https://foxford.ru/courses/17240/landing","grades":[9],"grade":9,"subject":"География","kind":"course","exams":["ОГЭ"],"workload":"1 раз в неделю","sessions":"37 занятий","cart":null,"modules":[{"title":"Источники географической информации","lessons":["Схемы залегания горных пород"]},{"title":"Земля — планета Солнечной системы","lessons":["Географические следствия движения Земли. Часть 1"]}]},{"id":"17224","title":"Курс по литературе с Василисой Кравченко для 9 класса (ОГЭ 2027)","format":"Онлайн и в записи","teacher":"Василиса Кравченко","duration":"9 месяцев","url":"https://foxford.ru/courses/17224/landing","grades":[9],"grade":9,"subject":"Литература","kind":"course","exams":["ОГЭ"],"workload":"2 раза в неделю","sessions":"67 занятий","cart":null,"modules":[]},{"id":"17241","title":"Авторский курс по профильной математике с Борисом Трушиным с 0 до 70 для 10-11 класса (ЕГЭ 2027)","format":"Онлайн и в записи","teacher":"Борис Трушин","duration":"8 месяцев","url":"https://foxford.ru/courses/17241/landing","grades":[10,11],"grade":10,"subject":"Математика","track":"Профильная","level":"с 0 до 70","kind":"course","exams":["ЕГЭ"],"minutes_per_week":180,"workload":"180 мин в неделю без домашнего задания","sessions":"30 занятий","cart":null,"modules":[{"title":"Выражения, уравнения и функции. Тригонометрия","lessons":["Квадратный трёхчлен. Теорема Виета. График квадратичной функции (задания №6, №9 и №11)"]},{"title":"Уравнения. Функции. Геометрия","lessons":[]}]},{"id":"17247","title":"Авторский курс по физике с Михаилом Пенкиным для 10 класса (ЕГЭ 2028)","format":"Онлайн и в записи","teacher":"Михаил Пенкин","duration":"8 месяцев","url":"https://foxford.ru/courses/17247/landing","grades":[10],"grade":10,"subject":"Физика","kind":"course","exams":["ЕГЭ"],"minutes_per_week":180,"workload":"180 мин в неделю без домашнего задания","sessions":"32 занятия","cart":null,"modules":[{"title":"Прямолинейное равноускоренное движение","lessons":["Кинематика: прямолинейное равноускоренное движение (часть I)"]},{"title":"Криволинейное равноускоренное движение","lessons":["Кинематика: криволинейное равноускоренное движение, баллистика (часть I)"]},{"title":"Динамика","lessons":[]}]},{"id":"17238","title":"Курс по литературе с Василисой Кравченко для 10-11 класса (ЕГЭ 2027)","format":"Онлайн и в записи","teacher":"Василиса Кравченко","duration":"9 месяцев","url":"https://foxford.ru/courses/17238/landing","grades":[10,11],"grade":10,"subject":"Литература","kind":"course","exams":["ЕГЭ"],"minutes_per_week":240,"workload":"240 мин в неделю без домашнего задания","sessions":"77 занятий","cart":null,"modules":[{"title":"Роман-эпопея Л.Н. Толстого \"Война и мир\" в контексте отечественной литературы.","lessons":["Л. Н. Толстой «Война и мир» как роман-эпопея"]}]},{"id":"17245","title":"Курс по русскому языку с Дашей Ильичёвой для 10 класса (ЕГЭ 2028)","format":"Онлайн и в записи","teacher":"Даша Ильичёва","duration":"9 месяцев","url":"https://foxford.ru/courses/17245/landing","grades":[10],"grade":10,"subject":"Русский язык","kind":"course","exams":["ЕГЭ"],"minutes_per_week":180,"workload":"180 мин в неделю без домашнего задания","sessions":"65 занятий","cart":null,"modules":[{"title":"Орфография. Сочинение","lessons":["Пробный вариант ЕГЭ-2027 № 1"]},{"title":"Синтаксис и пунктуация. Сочинение","lessons":[]}]},{"id":"17244","title":"Курс по английскому языку с Викторией Симаковой для 10-11 класса (ЕГЭ 2027)","format":"Онлайн и в записи","teacher":"Виктория Симакова","duration":"8 месяцев","url":"https://foxford.ru/courses/17244/landing","grades":[10,11],"grade":10,"subject":"Английский язык","kind":"course","exams":["ЕГЭ"],"minutes_per_week":240,"workload":"240 мин в неделю без домашнего задания","sessions":"64 занятия","cart":null,"modules":[{"title":"Часть 1. Daily life","lessons":["Пробный вариант ЕГЭ №1"]},{"title":"Часть 2. Actions and communications","lessons":["Пробный вариант ЕГЭ №2"]}]},{"id":"17243","title":"Курс по информатике с Сергеем Горбачевым для 10 класса (ЕГЭ 2028)","format":"Онлайн и в записи","teacher":"Сергей Горбачёв","duration":"8 месяцев","url":"https://foxford.ru/courses/17243/landing","grades":[10],"grade":10,"subject":"Информатика","kind":"course","exams":["ЕГЭ"],"minutes_per_week":120,"workload":"120 мин в неделю без домашнего задания","sessions":"32 занятия","cart":null,"modules":[{"title":"Часть 1. Основы программирования","lessons":["Основы Python. Вводное занятие"]},{"title":"Часть 2. Решение простых задач на программирование","lessons":[]},{"title":"Часть 3. Электронные таблицы","lessons":[]}]},{"id":"17242","title":"Курс по базовой математике с Ниной Максимовой для 10-11 класса (ЕГЭ 2027)","format":"Онлайн и в записи","teacher":"Нина Максимова","duration":"9 месяцев","url":"https://foxford.ru/courses/17242/landing","grades":[10,11],"grade":10,"subject":"Математика","track":"Базовая","kind":"course","exams":["ЕГЭ"],"minutes_per_week":120,"workload":"120 мин в неделю без домашнего задания","sessions":"37 занятий","cart":null,"modules":[{"title":"Числа, выражения и уравнения","lessons":["Действия с числами"]},{"title":"Текстовые задачи","lessons":["Простейшие текстовые задачи и работа с формулами"]},{"title":"Планиметрия","lessons":["Углы и треугольники"]}]},{"id":"17249","title":"Курс по биологии с Лерой Луканцевой для 10 класса (ЕГЭ 2028)","format":"Онлайн и в записи","teacher":"Лера Луканцева","duration":"9 месяцев","url":"https://foxford.ru/courses/17249/landing","grades":[10],"grade":10,"subject":"Биология","kind":"course","exams":["ЕГЭ"],"minutes_per_week":120,"workload":"120 мин в неделю без домашнего задания","sessions":"36 занятий","cart":null,"modules":[{"title":"Молекулярный и клеточный уровень","lessons":["Биология как наука. Методы биологии"]},{"title":"Размножение. Генетика","lessons":["Размножение организмов"]},{"title":"Эволюция","lessons":[]}]},{"id":"17248","title":"Курс по обществознанию с Полиной Кузнецовой для 10 класса (ЕГЭ 2028)","format":"Онлайн и в записи","teacher":"Полина Кузнецова","duration":"8 месяцев","url":"https://foxford.ru/courses/17248/landing","grades":[10],"grade":10,"subject":"Обществознание","kind":"course","exams":["ЕГЭ"],"minutes_per_week":240,"workload":"240 мин в неделю без домашнего задания","sessions":"60 занятий","cart":null,"modules":[{"title":"Человек и общество","lessons":["Человек"]},{"title":"Человек. Мир культуры","lessons":["Культура. Виды и формы культуры. Наука и образование"]},{"title":"Социальные отношения","lessons":[]}]},{"id":"17246","title":"Курс по русскому языку с Вероникой Авраменко для 10 класса (ЕГЭ 2028)","format":"Онлайн и в записи","teacher":"Вероника Авраменко","duration":"9 месяцев","url":"https://foxford.ru/courses/17246/landing","grades":[10],"grade":10,"subject":"Русский язык","kind":"course","exams":["ЕГЭ"],"minutes_per_week":240,"workload":"240 мин в неделю без домашнего задания","sessions":"60 занятий","cart":null,"modules":[{"title":"Система языка. Орфография","lessons":["Пробный вариант №1 ЕГЭ-2027 по русскому языку"]},{"title":"Сочинение формата КИМ ЕГЭ. Декабрьское (допускное) сочинение","lessons":[]}]},{"id":"17251","title":"Курс по истории с Елизаветой Куликовой для 10 класса (ЕГЭ 2028)","format":"Онлайн и в записи","teacher":"Елизавета Куликова","duration":"10 месяцев","url":"https://foxford.ru/courses/17251/landing","grades":[10],"grade":10,"subject":"История","kind":"course","exams":["ЕГЭ"],"minutes_per_week":120,"workload":"120 мин в неделю без домашнего задания","sessions":"37 занятий","cart":null,"modules":[{"title":"Часть 1. История Древнего мира и Средних веков. История Древней Руси и политической раздробленности","lessons":[]}]},{"id":"17250","title":"Курс по химии \"Химия на опыте\" с Александром Чорбу для 10 класса (ЕГЭ 2028)","format":"Онлайн и в записи","teacher":"Александр Чорбу","duration":"10 месяцев","url":"https://foxford.ru/courses/17250/landing","grades":[10],"grade":10,"subject":"Химия","kind":"course","exams":["ЕГЭ"],"minutes_per_week":120,"workload":"120 мин в неделю без домашнего задания","sessions":"41 занятие","cart":null,"modules":[{"title":"Часть 1. Теория строения органических соединений А.М.Бутлерова. Классификация и номенклатура органических веществ","lessons":["Предмет органической химии. Теория строения органических соединений А.М.Бутлерова."]}]},{"id":"17239","title":"Подготовка к итоговому сочинению с Дашей Ильичёвой для 11 класса (ЕГЭ 2027)","format":"В записи","teacher":"Даша Ильичёва","duration":"10 занятий","url":"https://foxford.ru/courses/17239/landing","grades":[11],"grade":11,"subject":"Русский язык","kind":"course","exams":["ЕГЭ"],"cart":null,"modules":[]},{"id":"17228","title":"Курс по русскому языку с Дашей Ильичёвой для 11 класса (ЕГЭ 2027)","format":"Онлайн и в записи","teacher":"Даша Ильичёва","duration":"9 месяцев","url":"https://foxford.ru/courses/17228/landing","grades":[11],"grade":11,"subject":"Русский язык","kind":"course","exams":["ЕГЭ"],"minutes_per_week":180,"workload":"180 мин в неделю без домашнего задания, также видео для самостоятельного изучения","sessions":"111 занятий","cart":null,"modules":[{"title":"Языковые нормы (синтаксические и морфологические). Текст. Сочинение: формат, структура, композиция, комментарий","lessons":["Грамматика (синтаксические нормы). Задание 8"]}]},{"id":"17225","title":"Авторский курс по профильной математике с Борисом Трушиным с 60 до 100 для 11 класса (ЕГЭ 2027)","format":"Онлайн и в записи","teacher":"Борис Трушин","duration":"8 месяцев","url":"https://foxford.ru/courses/17225/landing","grades":[11],"grade":11,"subject":"Математика","track":"Профильная","level":"с 60 до 100","kind":"course","exams":["ЕГЭ"],"minutes_per_week":180,"workload":"180 мин в неделю без домашнего задания","sessions":"30 занятий","cart":null,"modules":[{"title":"Задачи на свойства чисел. Тригонометрия","lessons":["Введение в теорию чисел (задание №19)"]},{"title":"Уравнения и неравенства. Планиметрия","lessons":[]},{"title":"Планиметрия. Задание с параметром","lessons":[]}]},{"id":"17229","title":"Авторский курс по физике с Михаилом Пенкиным для 11 класса (ЕГЭ 2027)","format":"Онлайн и в записи","teacher":"Михаил Пенкин","duration":"9 месяцев","url":"https://foxford.ru/courses/17229/landing","grades":[11],"grade":11,"subject":"Физика","kind":"course","exams":["ЕГЭ"],"minutes_per_week":360,"workload":"360 мин в неделю без домашнего задания, дополнительно 180 мин раз в месяц","sessions":"74 занятия","cart":null,"modules":[{"title":"Кинематика","lessons":["Кинематика: прямолинейное равноускоренное движение (часть I)"]},{"title":"Динамика","lessons":["Динамика: законы Ньютона и их применение (часть I)"]},{"title":"Статика. Гидростатика. Законы сохранения","lessons":[]}]},{"id":"17231","title":"Курс по обществознанию с Полиной Кузнецовой для 11 класса (ЕГЭ 2027)","format":"Онлайн и в записи","teacher":"Полина Кузнецова","duration":"9 месяцев","url":"https://foxford.ru/courses/17231/landing","grades":[11],"grade":11,"subject":"Обществознание","kind":"course","exams":["ЕГЭ"],"minutes_per_week":240,"workload":"240 мин в неделю без домашнего задания","sessions":"69 занятий","cart":null,"modules":[{"title":"Человек и общество","lessons":["Системное строение общества. Социальные институты"]},{"title":"Человек и общество (часть 2/2). Социальные отношения (часть 1/2)","lessons":[]}]},{"id":"17255","title":"Курс по информатике с Сергеем Горбачевым для 11 класса (ЕГЭ 2027)","format":"Онлайн и в записи","teacher":"Сергей Горбачёв","duration":"8 месяцев","url":"https://foxford.ru/courses/17255/landing","grades":[11],"grade":11,"subject":"Информатика","kind":"course","exams":["ЕГЭ"],"minutes_per_week":240,"workload":"240 мин в неделю без домашнего задания","sessions":"63 занятия","cart":null,"modules":[{"title":"Модуль 1. Основы Python и базовые конструкции","lessons":["Простые алгоритмы для исполнителей. Основы Python(Задание 6)"]}]},{"id":"17227","title":"Курс по русскому языку с Вероникой Авраменко для 11 класса (ЕГЭ 2027)","format":"Онлайн и в записи","teacher":"Вероника Авраменко","duration":"9 месяцев","url":"https://foxford.ru/courses/17227/landing","grades":[11],"grade":11,"subject":"Русский язык","kind":"course","exams":["ЕГЭ"],"minutes_per_week":240,"workload":"240 мин в неделю без домашнего задания","sessions":"67 занятий","cart":null,"modules":[{"title":"Сочинение формата КИМ ЕГЭ. Итоговое сочинение","lessons":["Пробный вариант № 1 ЕГЭ-2027 по русскому языку"]}]},{"id":"17226","title":"Курс по профильной математике с Ниной Максимовой для 11 класса (ЕГЭ 2027)","format":"Онлайн и в записи","teacher":"Нина Максимова","duration":"9 месяцев","url":"https://foxford.ru/courses/17226/landing","grades":[11],"grade":11,"subject":"Математика","track":"Профильная","kind":"course","exams":["ЕГЭ"],"minutes_per_week":240,"workload":"240 мин в неделю без домашнего задания","sessions":"64 занятия","cart":null,"modules":[{"title":"Выражения, уравнения, неравенства","lessons":["Рациональные и иррациональные уравнения. Степенные и логарифмические выражения"]},{"title":"Планиметрия","lessons":["Треугольники и их свойства"]},{"title":"Векторы и тригонометрия","lessons":[]}]},{"id":"17237","title":"Курс по истории с Елизаветой Куликовой для 11 класса (ЕГЭ 2027)","format":"Онлайн и в записи","teacher":"Елизавета Куликова","duration":"9 месяцев","url":"https://foxford.ru/courses/17237/landing","grades":[11],"grade":11,"subject":"История","kind":"course","exams":["ЕГЭ"],"minutes_per_week":240,"workload":"240 мин в неделю без домашнего задания","sessions":"69 занятий","cart":null,"modules":[{"title":"Модуль 1. История России в IX – начале XVI вв.","lessons":[]},{"title":"Модуль 2. История России в начале XVI – XVII вв.","lessons":[]}]},{"id":"17233","title":"Курс по биологии с Лерой Луканцевой для 11 класса (ЕГЭ 2027)","format":"Онлайн и в записи","teacher":"Лера Луканцева","duration":"8 месяцев","url":"https://foxford.ru/courses/17233/landing","grades":[11],"grade":11,"subject":"Биология","kind":"course","exams":["ЕГЭ"],"minutes_per_week":360,"workload":"360 мин в неделю без домашнего задания","sessions":"68 занятий","cart":null,"modules":[{"title":"Молекулярный и клеточный уровень","lessons":["Биология как наука. Свойства живого"]},{"title":"Генетика","lessons":["Основы генетики. Законы Г. Менделя"]},{"title":"Человек","lessons":["Ткани человека. Кожа"]}]},{"id":"17236","title":"Курс по химии \"Химия на опыте\" с Александром Чорбу для 11 класса (ЕГЭ 2027)","format":"Онлайн и в записи","teacher":"Александр Чорбу","duration":"9 месяцев","url":"https://foxford.ru/courses/17236/landing","grades":[11],"grade":11,"subject":"Химия","kind":"course","exams":["ЕГЭ"],"minutes_per_week":240,"workload":"240 мин в неделю без домашнего задания","sessions":"83 занятия","cart":null,"modules":[{"title":"Начала химии","lessons":["Предмет химии. Вещество. Строение атома"]},{"title":"Общая химия","lessons":["Скорость химической реакции"]},{"title":"Химия классов неорганических соединений","lessons":["Растворы. Массовая доля вещества"]}]},{"id":"17235","title":"Курс по химии с Тимой Рудневым для 11 класса (ЕГЭ 2027)","format":"Онлайн и в записи","teacher":"Тима Руднев","duration":"9 месяцев","url":"https://foxford.ru/courses/17235/landing","grades":[11],"grade":11,"subject":"Химия","kind":"course","exams":["ЕГЭ"],"minutes_per_week":240,"workload":"240 мин в неделю без домашнего задания","sessions":"76 занятий","cart":null,"modules":[{"title":"Начала химии","lessons":["Пробный вариант №1 ЕГЭ-2027 по химии"]},{"title":"Общая химия","lessons":["Оксиды"]},{"title":"Решение расчетных задач","lessons":[]}]},{"id":"18391","title":"Школьная математика для 5 класса по программе Л.Г.Петерсон","format":"В записи","teacher":"Наталия Волошина","duration":"60 занятий","url":"https://foxford.ru/courses/18391/landing","grades":[5],"grade":5,"subject":"Математика","kind":"course","exams":["Школьная программа"],"cart":null,"modules":[]},{"id":"17409","title":"Школьная история для 5 класса","format":"В записи","teacher":"Константин Касаткин","duration":"60 занятий","url":"https://foxford.ru/courses/17409/landing","grades":[5],"grade":5,"subject":"История","kind":"course","exams":["Школьная программа"],"cart":null,"modules":[]},{"id":"17385","title":"Школьный русский язык для 6 класса","format":"В записи","teacher":"Айсылу Сагитова","duration":"60 занятий","url":"https://foxford.ru/courses/17385/landing","grades":[6],"grade":6,"subject":"Русский язык","kind":"course","exams":["Школьная программа"],"cart":null,"modules":[]},{"id":"17410","title":"Школьная история для 6 класса","format":"В записи","teacher":"Константин Касаткин","duration":"60 занятий","url":"https://foxford.ru/courses/17410/landing","grades":[6],"grade":6,"subject":"История","kind":"course","exams":["Школьная программа"],"cart":null,"modules":[]},{"id":"14153","title":"5 сложных тем по математике для 6 класса","format":"В записи","teacher":"Нина Максимова","duration":"5 занятий","url":"https://foxford.ru/courses/14153/landing","grades":[6],"grade":6,"subject":"Математика","kind":"course","exams":["Школьная программа"],"cart":null,"modules":[]},{"id":"17201","title":"Курс по математике с Мишей Будулом для 7 класса","format":"Онлайн и в записи","teacher":"Миша Будул","duration":"9 месяцев","url":"https://foxford.ru/courses/17201/landing","grades":[7],"grade":7,"subject":"Математика","kind":"course","exams":["Школьная программа"],"minutes_per_week":120,"workload":"120 мин в неделю без домашнего задания","sessions":"32 занятия","cart":null,"modules":[{"title":"Арифметика + Начала геометрии","lessons":["Дроби, рациональные числа и действия с ними"]},{"title":"Проценты. Выражения. Треугольники","lessons":[]},{"title":"Преобразования. ФСУ","lessons":["Преобразования выражений"]}]},{"id":"17164","title":"Курс по русскому языку с Вероникой Авраменко для 7 класса","format":"Онлайн и в записи","teacher":"Вероника Авраменко","duration":"9 месяцев","url":"https://foxford.ru/courses/17164/landing","grades":[7],"grade":7,"subject":"Русский язык","kind":"course","exams":["Школьная программа"],"minutes_per_week":120,"workload":"120 мин в неделю без домашнего задания","sessions":"32 занятия","cart":null,"modules":[{"title":"Повторение изученного в 5–6 классах. Культура речи","lessons":["Пробный вариант в формате ВПР № 1"]}]},{"id":"19319","title":"Школьная биология. 8 класс (Домашняя школа)","format":"В записи","teacher":"Надежда Левина","duration":"30 занятий","url":"https://foxford.ru/courses/19319/landing","grades":[8],"grade":8,"subject":"Биология","kind":"course","exams":["Школьная программа"],"cart":null,"modules":[]},{"id":"10529","title":"Курс практической биологии для 5-9 классов","format":"В записи","teacher":"Инга Булатова","duration":"30 занятий","url":"https://foxford.ru/courses/10529/landing","grades":[5,6,7,8,9],"grade":5,"subject":"Биология","kind":"course","exams":["Школьная программа"],"cart":null,"modules":[]},{"id":"5461","title":"Грамматика английского языка продвинутого уровня","format":"В записи","teacher":"Ирина Ганина","duration":"22 занятия","url":"https://foxford.ru/courses/5461/landing","grades":[8],"grade":8,"subject":"Английский язык","kind":"course","exams":["Школьная программа"],"cart":null,"modules":[]},{"id":"5462","title":"Навык письма на английском языке","format":"В записи","teacher":"Алла Васильева","duration":"11 занятий","url":"https://foxford.ru/courses/5462/landing","grades":[8],"grade":8,"subject":"Английский язык","kind":"course","exams":["Школьная программа"],"cart":null,"modules":[]},{"id":"coach-1","title":"Репетитор по математике для 5-8 классов","format":"Индивидуально","duration":"от 4 до 128 занятий","url":"https://foxford.ru/coach/courses/1/landing","grades":[5,6,7,8],"grade":5,"subject":"Математика","kind":"coach","exams":["Школьная программа"],"cart":null,"modules":[]},{"id":"coach-29","title":"Репетитор по математике: подготовка к ОГЭ","format":"Индивидуально","duration":"от 4 до 128 занятий","url":"https://foxford.ru/coach/courses/29/landing","grades":[8,9],"grade":8,"subject":"Математика","kind":"coach","exams":["ОГЭ"],"cart":null,"modules":[]},{"id":"coach-3","title":"Репетитор по русскому языку для 5-8 классов","format":"Индивидуально","duration":"от 4 до 128 занятий","url":"https://foxford.ru/coach/courses/3/landing","grades":[5,6,7,8],"grade":5,"subject":"Русский язык","kind":"coach","exams":["Школьная программа"],"cart":null,"modules":[]},{"id":"coach-25","title":"Репетитор по русскому языку: подготовка к ЕГЭ","format":"Индивидуально","duration":"от 4 до 128 занятий","url":"https://foxford.ru/coach/courses/25/landing","grades":[10,11],"grade":10,"subject":"Русский язык","kind":"coach","exams":["ЕГЭ"],"cart":null,"modules":[]},{"id":"coach-62","title":"Репетитор по информатике: подготовка к ЕГЭ","format":"Индивидуально","duration":"от 4 до 128 занятий","url":"https://foxford.ru/coach/courses/62/landing","grades":[10,11],"grade":10,"subject":"Информатика","kind":"coach","exams":["ЕГЭ"],"cart":null,"modules":[]},{"id":"coach-52","title":"Репетитор по информатике: подготовка к ОГЭ","format":"Индивидуально","duration":"от 4 до 128 занятий","url":"https://foxford.ru/coach/courses/52/landing","grades":[8,9],"grade":8,"subject":"Информатика","kind":"coach","exams":["ОГЭ"],"cart":null,"modules":[]},{"id":"coach-5","title":"Репетитор по информатике для 5-9 классов","format":"Индивидуально","duration":"от 4 до 128 занятий","url":"https://foxford.ru/coach/courses/5/landing","grades":[5,6,7,8,9],"grade":5,"subject":"Информатика","kind":"coach","exams":["Школьная программа"],"cart":null,"modules":[]},{"id":"coach-100","title":"Репетитор по информатике для 10-11 классов","format":"Индивидуально","duration":"от 4 до 128 занятий","url":"https://foxford.ru/coach/courses/100/landing","grades":[10,11],"grade":10,"subject":"Информатика","kind":"coach","exams":["Школьная программа"],"cart":null,"modules":[]},{"id":"coach-45","title":"Репетитор по обществознанию: подготовка к ЕГЭ","format":"Индивидуально","duration":"от 4 до 128 занятий","url":"https://foxford.ru/coach/courses/45/landing","grades":[10,11],"grade":10,"subject":"Обществознание","kind":"coach","exams":["ЕГЭ"],"cart":null,"modules":[]},{"id":"coach-48","title":"Репетитор по обществознанию: подготовка к ОГЭ","format":"Индивидуально","duration":"от 4 до 128 занятий","url":"https://foxford.ru/coach/courses/48/landing","grades":[8,9],"grade":8,"subject":"Обществознание","kind":"coach","exams":["ОГЭ"],"cart":null,"modules":[]},{"id":"coach-11","title":"Репетитор по обществознанию для 5-9 классов","format":"Индивидуально","duration":"от 4 до 128 занятий","url":"https://foxford.ru/coach/courses/11/landing","grades":[5,6,7,8,9],"grade":5,"subject":"Обществознание","kind":"coach","exams":["Школьная программа"],"cart":null,"modules":[]},{"id":"coach-4","title":"Репетитор по английскому языку для школьников","format":"Индивидуально","duration":"от 4 до 128 занятий","url":"https://foxford.ru/coach/courses/4/landing","grades":[5,6,7,8,9,10,11],"grade":5,"subject":"Английский язык","kind":"coach","exams":["Школьная программа"],"cart":null,"modules":[]},{"id":"coach-58","title":"Репетитор по истории: подготовка к ЕГЭ","format":"Индивидуально","duration":"от 4 до 128 занятий","url":"https://foxford.ru/coach/courses/58/landing","grades":[10,11],"grade":10,"subject":"История","kind":"coach","exams":["ЕГЭ"],"cart":null,"modules":[]},{"id":"coach-10","title":"Репетитор по истории для 5-9 классов","format":"Индивидуально","duration":"от 4 до 128 занятий","url":"https://foxford.ru/coach/courses/10/landing","grades":[5,6,7,8,9],"grade":5,"subject":"История","kind":"coach","exams":["Школьная программа"],"cart":null,"modules":[]},{"id":"coach-47","title":"Репетитор по истории: подготовка к ОГЭ","format":"Индивидуально","duration":"от 4 до 128 занятий","url":"https://foxford.ru/coach/courses/47/landing","grades":[8,9],"grade":8,"subject":"История","kind":"coach","exams":["ОГЭ"],"cart":null,"modules":[]},{"id":"coach-61","title":"Репетитор по биологии: подготовка к ЕГЭ","format":"Индивидуально","duration":"от 4 до 128 занятий","url":"https://foxford.ru/coach/courses/61/landing","grades":[10,11],"grade":10,"subject":"Биология","kind":"coach","exams":["ЕГЭ"],"cart":null,"modules":[]},{"id":"coach-51","title":"Репетитор по биологии: подготовка к ОГЭ","format":"Индивидуально","duration":"от 4 до 128 занятий","url":"https://foxford.ru/coach/courses/51/landing","grades":[8,9],"grade":8,"subject":"Биология","kind":"coach","exams":["ОГЭ"],"cart":null,"modules":[]},{"id":"coach-7","title":"Репетитор по биологии для 5-9 классов","format":"Индивидуально","duration":"от 4 до 128 занятий","url":"https://foxford.ru/coach/courses/7/landing","grades":[5,6,7,8,9],"grade":5,"subject":"Биология","kind":"coach","exams":["Школьная программа"],"cart":null,"modules":[]},{"id":"coach-60","title":"Репетитор по химии: подготовка к ЕГЭ","format":"Индивидуально","duration":"от 4 до 128 занятий","url":"https://foxford.ru/coach/courses/60/landing","grades":[10,11],"grade":10,"subject":"Химия","kind":"coach","exams":["ЕГЭ"],"cart":null,"modules":[]},{"id":"coach-9","title":"Репетитор по химии для 8-9 классов","format":"Индивидуально","duration":"от 4 до 128 занятий","url":"https://foxford.ru/coach/courses/9/landing","grades":[8,9],"grade":8,"subject":"Химия","kind":"coach","exams":["Школьная программа"],"cart":null,"modules":[]},{"id":"coach-50","title":"Репетитор по химии: подготовка к ОГЭ","format":"Индивидуально","duration":"от 4 до 128 занятий","url":"https://foxford.ru/coach/courses/50/landing","grades":[8,9],"grade":8,"subject":"Химия","kind":"coach","exams":["ОГЭ"],"cart":null,"modules":[]},{"id":"coach-46","title":"Репетитор по географии: подготовка к ОГЭ","format":"Индивидуально","duration":"от 4 до 128 занятий","url":"https://foxford.ru/coach/courses/46/landing","grades":[8,9],"grade":8,"subject":"География","kind":"coach","exams":["ОГЭ"],"cart":null,"modules":[]},{"id":"coach-12","title":"Репетитор по географии для 5-9 классов","format":"Индивидуально","duration":"от 4 до 128 занятий","url":"https://foxford.ru/coach/courses/12/landing","grades":[5,6,7,8,9],"grade":5,"subject":"География","kind":"coach","exams":["Школьная программа"],"cart":null,"modules":[]},{"id":"coach-57","title":"Репетитор по географии: подготовка к ЕГЭ","format":"Индивидуально","duration":"от 4 до 128 занятий","url":"https://foxford.ru/coach/courses/57/landing","grades":[10,11],"grade":10,"subject":"География","kind":"coach","exams":["ЕГЭ"],"cart":null,"modules":[]},{"id":"coach-59","title":"Репетитор по литературе: подготовка к ЕГЭ","format":"Индивидуально","duration":"от 4 до 128 занятий","url":"https://foxford.ru/coach/courses/59/landing","grades":[10,11],"grade":10,"subject":"Литература","kind":"coach","exams":["ЕГЭ"],"cart":null,"modules":[]},{"id":"coach-19","title":"Репетитор по литературе для 5-9 классов","format":"Индивидуально","duration":"от 4 до 128 занятий","url":"https://foxford.ru/coach/courses/19/landing","grades":[5,6,7,8,9],"grade":5,"subject":"Литература","kind":"coach","exams":["Школьная программа"],"cart":null,"modules":[]},{"id":"coach-49","title":"Репетитор по литературе: подготовка к ОГЭ","format":"Индивидуально","duration":"от 4 до 128 занятий","url":"https://foxford.ru/coach/courses/49/landing","grades":[8,9],"grade":8,"subject":"Литература","kind":"coach","exams":["ОГЭ"],"cart":null,"modules":[]},{"id":"coach-2","title":"Репетитор по физике для 7-9 классов","format":"Индивидуально","duration":"от 4 до 128 занятий","url":"https://foxford.ru/coach/courses/2/landing","grades":[7,8,9],"grade":7,"subject":"Физика","kind":"coach","exams":["Школьная программа"],"cart":null,"modules":[]},{"id":"coach-24","title":"Репетитор по физике: подготовка к ЕГЭ","format":"Индивидуально","duration":"от 4 до 128 занятий","url":"https://foxford.ru/coach/courses/24/landing","grades":[10,11],"grade":10,"subject":"Физика","kind":"coach","exams":["ЕГЭ"],"cart":null,"modules":[]},{"id":"coach-30","title":"Репетитор по физике: подготовка к ОГЭ","format":"Индивидуально","duration":"от 4 до 128 занятий","url":"https://foxford.ru/coach/courses/30/landing","grades":[8,9],"grade":8,"subject":"Физика","kind":"coach","exams":["ОГЭ"],"cart":null,"modules":[]},{"id":"coach-97","title":"Репетитор по физике для 10-11 классов","format":"Индивидуально","duration":"от 4 до 128 занятий","url":"https://foxford.ru/coach/courses/97/landing","grades":[10,11],"grade":10,"subject":"Физика","kind":"coach","exams":["Школьная программа"],"cart":null,"modules":[]},{"id":"coach-31","title":"Репетитор по русскому языку: подготовка к ОГЭ","format":"Индивидуально","duration":"от 4 до 128 занятий","url":"https://foxford.ru/coach/courses/31/landing","grades":[8,9],"grade":8,"subject":"Русский язык","kind":"coach","exams":["ОГЭ"],"cart":null,"modules":[]},{"id":"coach-96","title":"Репетитор по русскому языку для 10-11 классов","format":"Индивидуально","duration":"от 4 до 128 занятий","url":"https://foxford.ru/coach/courses/96/landing","grades":[10,11],"grade":10,"subject":"Русский язык","kind":"coach","exams":["Школьная программа"],"cart":null,"modules":[]},{"id":"coach-23","title":"Репетитор по математике: подготовка к профильному ЕГЭ","format":"Индивидуально","duration":"от 4 до 128 занятий","url":"https://foxford.ru/coach/courses/23/landing","grades":[10,11],"grade":10,"subject":"Математика","track":"Профильная","kind":"coach","exams":["ЕГЭ"],"cart":null,"modules":[]},{"id":"coach-95","title":"Репетитор по математике: подготовка к базе ЕГЭ","format":"Индивидуально","duration":"от 4 до 128 занятий","url":"https://foxford.ru/coach/courses/95/landing","grades":[10,11],"grade":10,"subject":"Математика","track":"Базовая","kind":"coach","exams":["ЕГЭ"],"cart":null,"modules":[]},{"id":"coach-28","title":"Репетитор по английскому языку: подготовка к ЕГЭ","format":"Индивидуально","duration":"от 4 до 128 занятий","url":"https://foxford.ru/coach/courses/28/landing","grades":[10,11],"grade":10,"subject":"Английский язык","kind":"coach","exams":["ЕГЭ"],"cart":null,"modules":[]},{"id":"coach-32","title":"Репетитор по английскому языку: подготовка к ОГЭ","format":"Индивидуально","duration":"от 4 до 128 занятий","url":"https://foxford.ru/coach/courses/32/landing","grades":[8,9],"grade":8,"subject":"Английский язык","kind":"coach","exams":["ОГЭ"],"cart":null,"modules":[]}];
+
+</script><script>
+
+// Публичный каталог. Фильтрация по анкете без эвристического ранжирования.
+function trackPicker(){
+ if(!isMathExam(s))return '';
+ return `<h3>Какую математику сдаёшь?</h3><div class="weekTabs">
+ ${button('track:0','Профильную','chip '+(!isBasic(s)?'selected':''))}
+ ${button('track:1','Базовую','chip '+(isBasic(s)?'selected':''))}</div>
+ <small>${isBasic(s)?'Цель — оценка от 3 до 5.':'Цель — балл по стобалльной шкале.'}</small>`;
+}
+function matchingProducts(x){
+ return catalog.filter(p=>(p.grades||[p.grade]).includes(x.grade)&&p.subject===x.subject&&
+  (!p.exams?.length||p.exams.includes(x.mode))&&(!p.track||p.track===(x.track||'Профильная')));
+}
+const browseFilter={};
+const labels={course:'Курсы',coach:'Репетиторы'};
+const gradeText=p=>{const g=p.grades||[p.grade];return g.length===1?g[0]+' класс':g[0]+'–'+g[g.length-1]+' классы'};
+function searchCatalog(f){
+ const query=(f.query||'').toLowerCase().replaceAll('ё','е').trim().split(/\s+/);
+ return catalog.filter(p=>{
+ if(f.grade&&!(p.grades||[p.grade]).includes(+f.grade))return false;
+ if(f.subject&&p.subject!==f.subject)return false;
+ if(f.exam&&!p.exams?.includes(f.exam))return false;
+ if(f.kind&&p.kind!==f.kind)return false;
+ const keywords=[p.title,p.teacher,p.subject,p.track,p.format,...(p.modules||[]).map(m=>m.title)].join(' ').toLowerCase().replaceAll('ё','е');
+ return query.every(q=>keywords.includes(q));
+ });
+}
+function filters(key,title,values){
+ return `<select data-browse="${key}" aria-label="${title}"><option value="">${title}</option>${values.map(v=>`<option value="${esc(v)}" ${String(v)===browseFilter[key]?'selected':''}>${esc(labels[v]||v)}${key==='grade'?' класс':''}</option>`).join('')}</select>`;
+}
+function openCatalog(){
+ Object.assign(browseFilter,{grade:s.grade?String(s.grade):'',exam:s.mode||'',subject:s.subject||'',kind:'',query:''});
+ popup('Каталог Фоксфорда',`<div class="catalogBody">
+ <input data-browse="query" type="search" placeholder="Курс, преподаватель или тема" aria-label="Поиск по каталогу">
+ <div class="filters">${filters('grade','Все классы',CONFIG.grades)}${filters('subject','Все предметы',Object.keys(CONFIG.subjects))}
+ ${filters('exam','Все цели',['ОГЭ','ЕГЭ','Школьная программа'])}${filters('kind','Все форматы',['course','coach'])}</div>
+ <div id="catalogList">${catalogList()}</div></div>`,button('catalogLink','Весь каталог на foxford.ru '+icon('ArrowUpRight',17),'secondary'));
+}
+function catalogList(){
+ const list=searchCatalog(browseFilter);
+ return `<small role="status">Найдено ${list.length} из ${catalog.length}</small>${list.map(p=>`<button class="listing" data-act="visit:${catalog.indexOf(p)}">${tile(p.kind==='coach'?'UserRound':'GraduationCap',p.kind==='coach'?2:0)}<span>${esc(p.title)}<small>${esc([gradeText(p),p.format,p.duration].join(' · '))}</small></span>${icon('ArrowUpRight',17)}</button>`).join('')||'<p>В этой подборке совпадений нет. Попробуй снять один из фильтров или открой полный каталог.</p>'}`;
+}
+function refreshCatalog(){
+ const list=modal.querySelector('#catalogList');
+ if(list)list.innerHTML=catalogList();
+}
+function visitCourse(index){
+ const p=catalog[index];if(!p)return;
+ eventLog('product_opened',p.id);openLink(p.url);
+}
+function loadInfo(p){
+ if(!p.workload)return '';
+ let note='';
+ if(p.minutes_per_week&&s.minutes!=null&&examPath(s)){
+  const spare=s.minutes-p.minutes_per_week;
+  note=spare<0?`На занятия нужно на ${-spare} мин больше твоего лимита в неделю. Можно разобрать отдельные темы по записям.`:
+  spare===0?'Занятия займут весь твой недельный лимит. Для домашней работы понадобится дополнительное время.':
+  `После занятий в обычную неделю останется ${spare} мин из твоего лимита. Сверь это время с объёмом домашней работы.`;
+ }
+ return `<div class="workload">${icon('Clock',17)}<div>${esc(p.workload)}${note?`<p>${esc(note)}</p>`:''}</div></div>`;
+}
+function courseModules(p){
+ if(!p.modules?.length)return '';
+ return fold('Примеры тем и занятий',p.modules.map(m=>`<div class="fact"><strong>${esc(m.title)}</strong>${paragraphs(...m.lessons)}</div>`).join(''));
+}
+function productCards(){
+ const browse=true;
+ const note=browse&&s.products.length?`<p class="fine">Варианты для ${s.grade} класса по твоему предмету. Сравни формат, расписание и программу на сайте.</p>`:'';
+ if(!s.products.length)return `<p>По твоему запросу в подборке пока нет вариантов. Можно продолжить по плану самостоятельно.</p>${button('library','Открыть каталог','secondary')}`;
+ return note+s.products.map((p,i)=>{
+ const detail={...catalog.find(q=>q.id===p.id),...p};
+ const pick=s.products.length>1&&(CONFIG.demo||p.cart);
+ return `<article class="product ${s.chosen===i||s.products.length===1?'best':''}">
+ <div class="row"><div class="courseType">${tile(p.kind==='coach'?'UserRound':'GraduationCap',p.kind==='coach'?2:0)}<small>${esc(p.kind==='coach'?'Репетитор':p.track||'Курс')}</small></div>
+ ${pick?button('pick:'+i,s.chosen===i?'Выбрано':'Выбрать','badge'):''}</div>
+ <h3>${esc(p.title)}</h3>
+ ${p.teacher?`<p class="teacher">${esc(p.teacher)}</p>`:''}
+ <div class="muted">${[p.format,p.duration,p.sessions].filter(Boolean).map(esc).join(' · ')}</div>
+ ${loadInfo(detail)}${p.why?paragraphs(p.why):''}${courseModules(detail)}
+ ${button('detail:'+i,'Подробнее на Фоксфорде '+icon('ArrowUpRight',18),'secondary')}</article>`;
+ }).join('')+button('library','Другие варианты в каталоге','link');
+}
+function openProduct(i){
+ const p=s.products[i];if(!p)return;
+ eventLog('product_opened',p.id);
+ openLink(p.url);
+}
+
+
+</script>
+<script>
+
+const tg=window.Telegram?.WebApp, telegram=!!tg?.initData;
+const root=document.querySelector('#app'),modal=document.querySelector('#modal');
+const storageKey='foxford-test-1-'+(tg?.initDataUnsafe?.user?.id||'guest');
+let previewBackup=null;
+const esc=x=>String(x??'').replace(/[<>"'&]/g,c=>`&#${c.charCodeAt(0)};`);
+const icon=(name,size=21)=>`<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[name]||''}</svg>`;
+const tile=(name,c=0)=>`<span class="tile c${c}">${icon(name,23)}</span>`;
+const button=(action,label,cls='primary',disabled=false)=>`<button data-act="${action}" class="${cls}" ${disabled?'disabled':''}>${label}</button>`;
+const tip=t=>`<div class="hint">${icon('Info',17)}<span>${t}</span></div>`;
+const brand=`<div class="brand"><span>Фоксфорд</span><small>Тестовая версия</small></div>`;
+const head=()=>`<header>${brand}<div class="headerTools">${button('library',icon('BookOpen',19)+'<span>Каталог</span>','help browseBtn')}${button('help',icon('CircleHelp',20)+'<span>Как это работает</span>','help')}</div></header>`;
+let s=fresh(),catalog=PUBLIC_CATALOG,timeoutId,prevPct=0,activeTopic=0,pending=false,warned=false;
+const available=g=>Object.keys(CONFIG.subjects).filter(k=>CONFIG.subjects[k][0]<=g);
+function toast(msg){
+ const el=document.querySelector('#toast');el.textContent=msg;el.classList.add('show');
+ clearTimeout(timeoutId);timeoutId=setTimeout(()=>el.classList.remove('show'),3500);
+}
+function haptic(type='selectionChanged'){try{if(telegram&&tg.isVersionAtLeast('6.1'))tg.HapticFeedback[type]()}catch{}}
+function save(){
+ if(previewBackup)return;
+ s.updated=Date.now();const body=JSON.stringify(s);
+ try{localStorage.setItem(storageKey,body)}catch{if(!warned){warned=true;toast('Браузер не разрешил сохранять ответы на устройстве.')}}
+}
+function eventLog(){}
+function popup(title,body,actions=''){
+ modal.innerHTML=`<div class="dialogBody"><div class="row"><h2>${title}</h2><button aria-label="Закрыть" data-act="close" class="round">${icon('X')}</button></div>${body}${actions}</div>`;
+ if(!modal.open)modal.showModal();
+}
+function dismiss(){if(!pending)modal.close()}
+function help(){
+ popup('Как это работает',`<p>Выбери класс, предмет и цель. На самооценку и два задания понадобится около 5 минут.</p><p>Если хочешь, пройди ещё 6 заданий за 20 минут. Затем ты получишь разбор по темам и план занятий.</p><p>Ответы сохраняются ${CONFIG.demo?'в этом браузере':'в твоём аккаунте Telegram'}. Оценка предварительная и не предсказывает экзаменационный балл.</p>${CONFIG.demo?tip('Тестовая версия. План рассчитывается на устройстве по твоим ответам. Заявки и заказы никуда не отправляются.'):''}`,s.step==='home'?button('close','Понятно'):button('reset','Начать заново','secondary'));
+}
+function home(){
+ return `<main class="welcome"><div class="art">${scene()}</div><div class="intro">
+ <div class="greeting">${icon('Sparkles',18)}Привет${telegram&&tg.initDataUnsafe?.user?.first_name?', '+esc(tg.initDataUnsafe.user.first_name):''}!</div>
+ <h1>Узнай, как прийти<br><em>к своей цели</em></h1>
+ <p>Оценим твои знания, найдём точки роста и составим персональный план подготовки</p>
+ <div class="benefits">${[['ChartNoAxesColumn','Узнаешь свой текущий уровень'],['Target','Поймёшь, над чем стоит поработать'],['Route','Получишь индивидуальный план подготовки']].map(([i,t],k)=>`<div>${tile(i,[0,2,1][k])}${t}</div>`).join('')}</div>
+ <div class="startBar">${button('start','Начать диагностику '+icon('ArrowRight',22))}<small>${icon('Clock',16)} Около 5 минут <b>·</b> Тестовая версия</small><button type="button" class="exampleLink" data-act="example">Посмотреть пример результата</button></div></div></main>`;
+}
+const steps=['grade','subject','level','current','confidence','quick1','quick2','offer','hours','goal','prep'];
+function progress(pct,old=0){
+ return `<div role="progressbar" aria-label="Прогресс" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100" class="track"><div style="--before:${old}%;width:${pct}%"></div></div>`;
+}
+function layout(title,content,ok,sub='',next='Продолжить',extra=''){
+ const index=steps.indexOf(s.step),trial=s.step==='trial',i=trial?7:index,pct=Math.round(100*(i+1)/steps.length);
+ const line=progress(pct,prevPct);prevPct=pct;
+ return `<main class="wizard"><div class="nav"><button data-act="back" class="round" aria-label="Назад">${icon('ArrowLeft')}</button>
+ <div class="flex">${line}</div><b>${i+1} из ${steps.length}</b></div>
+ <section class="sheet" key="${s.step}">${s.subject&&i>1?`<div class="eyebrow">${s.grade} класс <b>·</b> ${s.subject} ${s.mode==='Школьная программа'?'':'<b>·</b> '+s.mode}</div>`:''}
+ <h1>${title}</h1>${sub?`<p>${sub}</p>`:''}${content}
+ <div class="actions">${button('next',next,'primary',!ok)}${extra}</div></section></main>`;
+}
+function option(action,label,chosen,ic='',multi=false){
+ return `<button aria-pressed="${!!chosen}" class="option ${chosen?'selected':''}" data-act="${action}">${ic}<span>${label}</span><i class="mark ${multi?'square':''}">${chosen?icon('Check',15):''}</i></button>`;
+}
+function options(key,items,icons=[],chosen=s[key]){
+ return `<div class="options">${items.map((v,i)=>option('choose:'+key+':'+i,v,chosen===i,icons[i]?tile(icons[i],i%6):'')).join('')}</div>`;
+}
+const chips=(key,values,chosen)=>`<div class="chips">${values.map(v=>button('value:'+key+':'+v,v+(key==='goal'&&v<100?'+':''),'chip '+(chosen===v?'selected':''))).join('')}</div>`;
+function scoring(key){
+ const goal=key==='goal',value=s[key],ege=s.mode==='ЕГЭ'&&!isBasic(s),school=s.mode==='Школьная программа',num=typeof value==='number',v=num?value:goal?80:50;
+ const title=goal?'К какому результату ты стремишься?':school?'Какая у тебя оценка по предмету?':'Какой результат у тебя сейчас?';
+ let body='';
+ if(ege){
+ body=`<div class="slider"><button class="round" data-act="adjust:${key}:-1" aria-label="Уменьшить">${icon('Minus')}</button><button data-act="value:${key}:${v}" class="score">${v}</button><button class="round" data-act="adjust:${key}:1" aria-label="Увеличить">${icon('Plus')}</button></div>
+ <input aria-label="Баллы" type="range" min="0" max="100" value="${v}" data-score="${key}" style="--fill:${v}%">
+ ${goal?chips(key,[60,70,80,90,100],value):''}`;
+ }else if(goal&&school)body=options('school',SCHOOL,[],SCHOOL.indexOf(value));
+ else body=chips(key,goal?[3,4,5]:[2,3,4,5],value);
+ const delta=goal&&typeof s.current==='number'&&!school?`<div class="delta" ${num||ege&&value==null?'':'hidden'}>Сейчас <b>${s.current}</b> ${icon('ArrowRight',18)} Цель <b id="desired">${v}</b></div>`:'';
+ return layout(title,body+delta+(goal&&ege?option('pass','Просто сдать',value==='Просто сдать'):'')+option('unknown:'+key,UNKNOWN,value===UNKNOWN),value!=null||ege,
+ goal?(ege?'Выбери целевой балл ЕГЭ.':school?'Выбери, что для тебя важнее всего.':isBasic(s)?'Выбери оценку по базовой математике.':'Выбери желаемую оценку на ОГЭ.'):school?'Вспомни последнюю четверть.':ege?'Укажи балл последнего пробника ЕГЭ из 100.':isBasic(s)?'Укажи оценку за пробник по базовой математике.':'Укажи оценку за последний пробник ОГЭ.',ege&&value==null?'Подтвердить · '+v+' из 100':'Продолжить');
+}
+function quizScreen(trial){
+ const n=trial?s.cursor:s.step==='quick1'?0:1,t=tasks(s)[n],done=Object.keys(s.answers).filter(i=>+i>=2).length;
+ const bar=trial?`<div class="row"><strong>Решено ${done} из 6</strong><span class="time">${icon('Timer',17)}<b id="timer">${clock()}</b></span></div>${progress(Math.round(done/6*100))}
+ <div class="numbers">${Array.from({length:6},(_,k)=>button('jump:'+(k+2),k+1,'chip '+(k+2===n?'selected':s.answers[k+2]!=null?'answered':''))).join('')}</div>`:'';
+ return layout(trial?'Бесплатный пробник':'Короткая проверка',bar+`<div class="question"><small>${t.topic} · Задание ${trial?n-1:n+1} из ${trial?6:2}</small><h2>${esc(t.q)}</h2></div>`+options('answer',t.options.map(esc),[],s.answers[n])+(!trial?option('choose:answer:3','Не знаю',s.answers[n]===3):''),trial||s.answers[n]!=null,'',trial&&n===7?'Завершить пробник':trial?'Следующее задание':'Продолжить',trial?button('skip','Пропустить задание','link'):'');
+}
+function wizard(){
+ switch(s.step){
+ case 'grade':return layout('В каком ты классе?',`<div class="grades">${CONFIG.grades.filter(g=>available(g).length).map(g=>button('grade:'+g,`<b>${g}</b> класс`,'grade '+(s.grade===g?'selected':''))).join('')}</div>`+(s.grade&&MODES(s.grade).length>1?`<h3>К чему готовишься?</h3>${options('mode',MODES(s.grade),['GraduationCap','BookOpen'],MODES(s.grade).indexOf(s.mode))}`:''),!!s.grade,'Подберём предметы и задания для твоего класса.');
+ case 'subject':return layout('По какому предмету хочешь улучшить результат?',`${trackPicker()}<div class="subjects">${available(s.grade,s.mode).map((name,i)=>{const [,ic,c]=CONFIG.subjects[name];return button('subject:'+i,tile(ic,c)+name,'subject '+(s.subject===name?'selected':''))}).join('')}</div>`,!!s.subject);
+ case 'level':return layout('Как ты оцениваешь свои знания по предмету?',options('level',LEVELS,['Footprints','BookOpen','CheckCheck','Rocket']),s.level!=null,'Это самооценка. Дальше проверим знания на заданиях.');
+ case 'current':case 'goal':return scoring(s.step);
+ case 'confidence':return layout('Какие темы вызывают больше всего трудностей?',Object.keys(BANK[s.subject]).map((t,i)=>`<div class="confidence"><strong>${t}</strong><div>${CONF.map((name,k)=>button('conf:'+i+':'+(k+1),name,'rate '+(s.confidence[t]===k+1?'selected':''))).join('')}</div></div>`).join(''),Object.keys(s.confidence).length===4,'Оцени, как справляешься с каждой темой.');
+ case 'quick1':case 'quick2':case 'trial':return quizScreen(s.step==='trial');
+ case 'offer':{
+ const finished=s.trial==='done',running=s.trial==='running';
+ return layout(finished?'Пробник завершён':'Хочешь получить более точный результат?',`<div class="offer">${tile(finished?'CircleCheck':'Timer',finished?1:2)}<div><b>${finished?'Верных ответов — '+diagnose(s).trial_exam.score+' из 6':'6 заданий · 20 минут'}</b><small>${finished?'Разбор по темам будет в твоём плане.':'Можно пропускать и возвращаться к заданиям.'}</small></div></div>`,true,finished?'Продолжим составлять твой план.':'Пройди бесплатное тестирование за 20 минут. Мы подробнее проверим твои знания и составим более точный план подготовки.',finished?'Продолжить':running?'Вернуться к пробнику':'Пройти бесплатный пробник',finished?'':button('without','Продолжить без пробника','secondary'));
+ }
+ case 'hours':return timeScreen();
+ case 'prep':return layout('Ты уже как-то готовишься?',`<div class="options">${PREP.map((t,i)=>option('prep:'+i,t,s.prep.includes(i),'',true)).join('')}</div>${examPath(s)?obstacles():''}`,s.prep.length>0,'Можно выбрать несколько вариантов.','Получить мой план '+icon('Sparkles',20));
+ }
+}
+
+
+</script><script>
+
+const examPath=x=>x.grade>=8&&['ОГЭ','ЕГЭ'].includes(x.mode);
+const BARRIERS=['Не хватает системы','Не понимаю, с чего начать','Волнуюсь на проверках','Не укладываюсь во время','Не хватает разбора ошибок'];
+const BOUNDS=[[5,120],[120,240],[240,360],[360,600],[601,10080]];
+function obstacles(){
+ return `<h3>Что мешает готовиться?</h3><small>Можно пропустить этот вопрос.</small><div class="options">${BARRIERS.map((t,i)=>option('barrier:'+i,t,s.barriers?.includes(i),'',true)).join('')}</div>`;
+}
+function dateNow(){
+ return new Date(Date.now()+3*3600000).toISOString().slice(0,10);
+}
+function timeScreen(){
+ const bounds=BOUNDS[s.hours];
+ const fields=!examPath(s)?'':`<div class="extraInputs">${bounds?`<label>Точный лимит в минутах за неделю<input id="weeklyBudget" inputmode="numeric" type="number" min="${bounds[0]}" max="${bounds[1]}" placeholder="От ${bounds[0]} до ${bounds[1]} мин" value="${s.minutes??''}"></label>`:''}<label>Когда у тебя экзамен?<input id="examDate" type="date" min="${dateNow()}" value="${esc(s.examDate)}"></label><small>Оба поля необязательны. Если даты ещё нет, оставь её пустой.</small></div>`;
+ return layout('Сколько времени ты готов уделять подготовке в неделю?',options('hours',HOURS,['Clock','Clock3','Calendar','CalendarDays','Zap','CircleHelp'])+fields,s.hours!=null);
+}
+function validTime(){
+ const b=BOUNDS[s.hours];
+ if(b&&s.minutes!=null&&(!Number.isInteger(s.minutes)||s.minutes<b[0]||s.minutes>b[1])){
+ toast(`Для этого диапазона укажи от ${b[0]} до ${b[1]} минут.`);return false;
+ }
+ if(s.examDate&&s.examDate<dateNow()){toast('Дата уже прошла. Выбери другую или очисти поле.');return false}
+ return true;
+}
+
+// Автономная иллюстрация результата. Этот код не выбирает курсы.
+function exampleReport(x,d){
+ const topics=[...d.scoring.topics].sort((a,b)=>a.value-b.value);
+ const evidence=t=>t.count?`Верно ${t.correct} из ${t.count}. Свою уверенность ты оценил на ${t.self} из 100.`:`Пока есть только самооценка — ${t.self} из 100.`;
+ const tested=topics.filter(t=>t.count);
+ const good=topics.filter(t=>t.correct>0&&t.correct===t.count);
+ const gaps=topics.filter(t=>t.count>t.correct||!t.count&&t.self<=50);
+ const uncertain=topics.filter(t=>!t.count);
+ const first=gaps[0]||uncertain[0]||topics[0], second=topics.find(t=>t!==first);
+ const focus=`«${first.name}»`, next=`«${second.name}»`;
+ const calibration=topics.flatMap(t=>{
+ const a=[];
+ if(t.self>=75&&t.count>t.correct)a.push({block:t.name,type:'слепая зона',comment:`Уверенность — ${t.self} из 100, но в задании есть ошибка. Прежде чем идти дальше, предскажи свой результат и реши похожий пример без подсказки.`});
+ if(t.self<=50&&t.correct)a.push({block:t.name,type:'скрытая сила',comment:`При уверенности ${t.self} из 100 есть верное решение. Начни с закрепления, а к теории вернись только в том месте, где возникнет вопрос.`});
+ return a;
+ });
+ const weeks=x.examDate?Math.max(0,Math.floor((Date.parse(x.examDate)-Date.parse(dateNow()))/604800000)):null;
+ const urgent=weeks!=null&&weeks<8,early=weeks!=null?weeks>30:[8,10].includes(x.grade);
+ const high=x.mode==='ЕГЭ'&&!isBasic(x)?x.goal>=90:x.goal===5;
+ const uncertainGoal=x.goal===UNKNOWN;
+ const guided=x.prep.some(k=>[1,2,3].includes(k));
+ const segment=uncertainGoal||x.goal==='Просто сдать'||(x.mode==='ОГЭ'||isBasic(x))&&x.goal===3?'A':guided?'C':'B';
+ const minutes=Math.min(x.minutes||[90,120,240,360,600,45][x.hours],600);
+ const count=Math.max(1,Math.min(10,Math.ceil(minutes/(minutes<=90?30:60))));
+ const length=Math.floor(minutes/count);
+ const rhythm=`${count} × ${length} мин`;
+ const warning=high&&(minutes<180||urgent)&&gaps.length>0;
+ const assumptions=['Карта ориентировочная. Без справочника нельзя перевести выполненные задания в экзаменационные баллы.'];
+ if(weeks==null)assumptions.push('Дата экзамена не задана. Контрольные точки отсчитываются от старта занятий.');
+ if(!x.minutes)assumptions.push(`Для первой недели предлагаю ${rhythm}. После неё проверь, удобно ли заниматься в таком темпе.`);
+ if(!tested.length)assumptions.push('Решённых заданий пока нет. Пройди короткий пробник, чтобы уточнить картину.');
+ if(uncertainGoal)assumptions.push('Пока цель не выбрана, на диаграмме показана только текущая оценка.');
+ const pace=urgent?'Сосредоточься на базовых заданиях и проверяй время решения. Новые сложные темы пока отложи.':early?'Выбери постоянные дни занятий. Сначала разбери школьную основу и только после этого сверяйся с форматом экзамена.':'Начни с повторяющихся ошибок. Разбирай по одному типу заданий за занятие и возвращайся к нему через несколько дней.';
+ const review=weeks!==null&&weeks<=16?'Через 2 недели':'Через 3 недели';
+ const routine=guided?`Сохрани текущие занятия. Принеси на ближайшее занятие две попытки по теме ${focus} и попроси разобрать первый шаг, на котором решения расходятся.`:x.prep.includes(5)?'':`Возьми одну тему из школьных материалов и проверь её без конспекта. Используй ${focus} для первой проверки.`;
+ const tasks1=[
+ `Открой пример по теме ${focus}. Закрой разбор и повтори первый шаг самостоятельно.`,
+ `Реши похожее задание по теме ${focus}. Отметь, что помешало, если ответ не совпал.`,
+ `Возьми задание по теме ${next}. Объясни ключевое правило своими словами.`,
+ `Вернись к первой ошибке без подсказок. Сравни две попытки и выпиши причину расхождения.`,
+ `Проверь себя по теме ${next}. До сверки с ответом оцени, насколько уверен в решении.`
+ ];
+ const tasks2=[
+ `Начни с нового задания по теме ${focus} без конспекта. Сравни с первой попыткой прошлой недели.`,
+ `Воспроизведи по памяти способ решения по теме ${next}. Проверь его на одном новом задании.`,
+ `Открой журнал ошибок и реши заново пример, в котором не получилось объяснить первый шаг.`,
+ `Возьми по одному знакомому заданию из двух тем. Сначала назови способ решения каждого.`,
+ `Поставь таймер и проверь себя на изученных темах. Запиши, что теперь получается без подсказок.`
+ ];
+ const week=(n,list)=>({week:n,sessions:Array.from({length:count},(_,i)=>({minutes:length,what:(i>=5?'На новом примере повтори проверку. ':'')+list[i%5]+(length>=40?' Затем самостоятельно реши ещё два похожих задания и проверь ответы.':'')}))});
+ const methods=[{method:'Вспоминание без подсказок',how:`Закрой готовый разбор по теме ${focus} и запиши первый шаг. Открой объяснение только для проверки.`},
+ {method:'Журнал ошибок',how:'Рядом с заданием укажи причину ошибки. Если не хватило знаний, разбери образец. Если пропустил условие, подчеркни в нём ключевые слова.'}];
+ if(x.barriers?.includes(2)||x.barriers?.includes(3))methods.push({method:'Репетиция с таймером',how:'Начни со знакомого задания в тишине. Заранее определи, когда перейдёшь к следующему. Предсказуемый порядок действий помогает меньше волноваться.'});
+ if(calibration.length)methods.push({method:'Сверка уверенности',how:`Перед проверкой по теме «${calibration[0].block}» запиши ожидаемый результат, затем сравни с решением.`});
+ return {
+ meta:{segment,segment_reason:segment==='A'?'Нужно уточнить цель.':guided?'Уже есть регулярная подготовка.':'Нужен порядок занятий.',data_basis:tested.length?'самооценка и диагностика':'только самооценка',confidence:tested.length===4?'средняя':'низкая',weeks_to_exam:weeks,assumptions,flags:[]},
+ headline:`Начни с темы ${focus} и проверь себя через неделю`,
+ intro:`${tested.length?`Задания дали информацию по темам — ${tested.map(t=>t.name).join(', ')}.`:'Пока опираемся на твою оценку. Пройди пробник, чтобы уточнить картину.'} ${!tested.length?'':uncertain.length?'По остальным темам понадобится ещё одна проверка.':'Сравни ход решения с тем, как ты оценивал свои силы.'}`,
+ diagnosis:{summary:`${focus}. ${evidence(first)} ${first.count>first.correct?'Это повод разобрать конкретное задание. Одной ошибки недостаточно, чтобы оценить всю тему.':'Проверь, получится ли повторить решение на новом примере.'}`,
+ strengths:good.map(t=>({block:t.name,evidence:evidence(t),comment:'Закрепи результат на новом задании через несколько дней.'})),
+ gaps:gaps.map((t,i)=>({block:t.name,evidence:evidence(t),why_it_matters:'Чтобы не тратить время на знакомые шаги, проверь, где впервые понадобилась подсказка.',priority:i?'средний':'высокий'})),calibration,
+ realism:{label:uncertainGoal||!tested.length?'Цель стоит уточнить':warning?'амбициозно':weeks===null?'Нужна дата экзамена':'реалистично при системе',
+ explanation:uncertainGoal?'Для начала выбери одну тему и проверь, сколько заданий решаешь самостоятельно.':!tested.length?'Уточни исходный уровень на пробнике.':warning?'При дополнительном занятии в неделю можно отдельно разбирать сложные задания. При текущем времени сначала добейся устойчивых решений на базовых примерах.':weeks===null?'За две недели проверь, хватает ли времени на практику и разбор ошибок. Без даты нельзя оценить весь путь до экзамена.':`До экзамена полных недель — ${weeks}. ${x.minutes?'При твоём лимите доступно до '+(weeks*x.minutes)+' минут за полные недели. ':''}${pace}`}},
+ radar:{scale:'0–100',axes:d.scoring.topics.map(t=>({block:t.name,current:t.value,needed_for_target:t.target??0,source:t.count?'оба':'самооценка'}))},
+ target_map:{summary:high?'Для высокой цели нужно охватить в том числе сложные задания. Сначала проверь, что простые шаги не вызывают вопросов.':'На этой неделе важнее научиться самостоятельно решать знакомые задания. Сверь типы заданий с демоверсией своего экзамена.',
+ secure:[{what:focus,why:evidence(first)+' Начни с одного типового примера.'}],
+ grow:[{what:next,why:high?'После базового примера добавь задание с несколькими шагами и объясни каждый из них.':'Закрепи способ решения без опоры на образец.'}],
+ later:[{what:high?'Редкие сочетания тем':'Самые трудоёмкие задания',why:high?'Вернись к ним, как только начнёшь уверенно проходить базовые шаги.':'Сначала проверь, можешь ли решать базовые задания без остановок.'}]},
+ strategy:{core_idea:pace,phases:[{name:'Проверить основу',when:'Первая неделя',focus:`Разбери задание по теме ${focus} и зафиксируй первую трудность.`,done_when:'Можешь объяснить первый шаг своими словами.'},{name:'Проверить устойчивость',when:'Вторая неделя',focus:`Сравни решения по темам ${focus} и ${next} с первыми попытками.`,done_when:'Видишь, где ещё нужна помощь, и решаешь знакомый пример без подсказок.'}],methods},
+ plan:{weekly_rhythm:`${rhythm} в неделю. ${x.hours===5?'Начни с коротких занятий, чтобы проверить, как они вписываются в расписание.':'Распредели занятия по разным дням. Последние минуты каждого занятия оставь на проверку.'}`,
+ first_two_weeks:[week(1,tasks1),week(2,tasks2)],checkpoints:[{when:'Через неделю',what:`Проверь, можешь ли объяснить решение по теме ${focus} без конспекта.`},{when:urgent?'В ближайшие дни':review,what:early?'Разбери задания из демоверсии по уже пройденным темам.':'Попробуй вариант на время. После проверки выбери одну повторяющуюся ошибку для следующего занятия.'}]},
+ current_prep:routine,foxford:{fit:'Первый шаг можно сделать самостоятельно.',courses:[],focus_modules:[],how_to_use:`Найди задание по теме ${focus} в школьном учебнике или открытом банке ФИПИ. Запиши решение и проверь его по образцу.`,honest_note:'После двух недель оцени, какие вопросы остаются даже после разбора. С ними можно обратиться к учителю.'},
+ first_step_today:`Выдели ${Math.min(20,length)} мин. ${tasks1[0]}`,closing:`Когда сможешь объяснить первый шаг по теме ${focus}, переходи к следующему примеру. Так ты увидишь свой прогресс на конкретных решениях.`
+ };
+}
+
+
+</script><script>
+
+let selectedWeek=0;
+const paragraphs=(...parts)=>parts.filter(Boolean).map(t=>`<p>${esc(t)}</p>`).join('');
+function reportTopics(){
+ const baseline=diagnose(s).scoring.topics;
+ if(!s.report)return baseline;
+ return s.report.radar.axes.map(axis=>{
+ const t=baseline.find(t=>t.name.toLowerCase()===axis.block.toLowerCase());
+ return {...t,name:axis.block,value:axis.current,target:s.goal===UNKNOWN?null:axis.needed_for_target,source:axis.source};
+ });
+}
+function chartView(){
+ const topics=reportTopics(),n=topics.length,active=topics[activeTopic]||topics[0];
+ const angle=i=>Math.PI*2*i/n;
+ const pt=(i,v)=>[150+Math.sin(angle(i))*v,150-Math.cos(angle(i))*v].map(Math.round).join(',');
+ const poly=fn=>topics.map((t,i)=>pt(i,fn(t))).join(' ');
+ const target=topics.some(t=>t.target!=null);
+ const source=active.source==='оба'?'самооценка и задания':active.source;
+ return `<div class="chartGrid"><div><div class="radar"><svg viewBox="0 0 300 300" aria-label="Навыки по темам">
+ ${[100,75,50,25].map(value=>`<polygon points="${poly(()=>value)}" fill="#f6f9ff" stroke="#dce4f3"/>`).join('')}
+ ${topics.map((t,i)=>`<path d="M150 150L${pt(i,100)}" stroke="#dce4f3"/>`).join('')}
+ ${target?`<polygon points="${poly(t=>t.target)}" fill="#33d5a524" stroke="#0e9f79" stroke-dasharray="5 4" stroke-width="2"/>`:''}
+ <polygon points="${poly(t=>t.value)}" stroke="#2464ff" stroke-width="3" fill="#2464ff35"/>
+ ${topics.map((t,i)=>{
+ const [x,y]=pt(i,t.value).split(','),[u,v]=pt(i,124).split(',');
+ return `<g class="axis" data-act="topic:${i}" role="button" tabindex="0" aria-label="${esc(t.name)}">
+ <circle cx="${x}" cy="${y}" r="${i===activeTopic?7:4}" fill="#2464ff" stroke="white" stroke-width="2"/>
+ <circle cx="${u}" cy="${v}" r="14" fill="${i===activeTopic?'#245fff':'#edf3ff'}"/>
+ <text x="${u}" y="${+v+5}" font-size="14" font-weight="600" text-anchor="middle" fill="${i===activeTopic?'white':'#3150b0'}">${i+1}</text>
+ <path d="M150,150 L${pt(i-.5,155)} L${pt(i,150)} L${pt(i+.5,155)}Z" fill="transparent"/></g>`;
+ }).join('')}</svg>
+ <div class="legend"><span>Сейчас</span>${target?'<span>Ориентир</span>':''}</div></div></div>
+ <div><h3>Навыки по темам</h3>
+ <div class="topicButtons">${topics.map((t,i)=>button('topic:'+i,`${i+1}. ${esc(t.name)}`,'chip '+(i===activeTopic?'selected':''))).join('')}</div>
+ <div class="topicInfo" aria-live="polite"><strong>${esc(active.name)}</strong><p>Сейчас ${active.value} из 100${target?`. Ориентир — ${active.target}.`:'.'}</p>
+ ${paragraphs('Основа оценки — '+source+'.',active.count?`Верно ${active.correct} из ${active.count} решённых.`:null)}</div></div></div>`;
+}
+function refreshChart(){
+ const place=root.querySelector?.('#chart');
+ if(place){place.innerHTML=chartView();return}
+ render(true);
+}
+function weekView(){
+ const weeks=s.report.plan.first_two_weeks,week=weeks[selectedWeek];
+ const total=week.sessions.reduce((a,t)=>a+t.minutes,0);
+ const done=week.sessions.filter((t,i)=>s.checked?.[week.week+'-'+i]).length;
+ return `<div class="weekTabs">${weeks.map((w,i)=>button('week:'+i,'Неделя '+w.week,'chip '+(i===selectedWeek?'selected':''))).join('')}</div>
+ <div class="row weekLabel"><strong>${total} мин за неделю</strong><small>Готово ${done} из ${week.sessions.length}</small></div>
+ ${progress(Math.round(100*done/week.sessions.length))}
+ <div class="sessions">${week.sessions.map((t,i)=>{
+ const id=week.week+'-'+i;
+ return option('session:'+id,`<b>Занятие ${i+1} · ${t.minutes} мин</b>${esc(t.what)}`,!!s.checked?.[id],'',true);
+ }).join('')}</div>`;
+}
+function refreshWeek(){
+ const place=root.querySelector?.('#week');
+ if(place)place.innerHTML=weekView();else render(true);
+}
+function toggleSession(id){
+ s.checked={...s.checked,[id]:!s.checked?.[id]};save();refreshWeek();
+}
+function fold(title,body,open=false){
+ return body?`<details ${open?'open':''}><summary>${esc(title)} ${icon('ChevronDown',17)}</summary>${body}</details>`:'';
+}
+function facts(items,title,fields){
+ return items.map(item=>`<div class="fact"><strong>${esc(title(item))}</strong>${paragraphs(...fields.map(k=>item[k]))}</div>`).join('');
+}
+function productActions(){
+ const idx=s.products.length===1?0:s.chosen;
+ const canBuy=idx!=null&&s.products[idx]&&(CONFIG.demo||s.products[idx].cart);
+ return `${canBuy?button('cart','Перейти к оформлению '+icon('ShoppingBag',20)):''}
+ ${button('consult',s.sent?(CONFIG.demo?'Форма проверена':'Заявка отправлена'):'Обсудить план с экспертом',canBuy?'secondary':'primary',s.sent)}`;
+}
+function methodReport(){
+ const r=s.report,a=r.diagnosis,m=r.target_map,ff=r.foxford,st=r.strategy,p=r.plan,d=diagnose(s);
+ const record=d.trial_exam,hasGoal=s.goal!==UNKNOWN;
+ const score=v=>typeof v==='number'?(isBasic(s)?'База · оценка ':s.mode+' · ')+v:esc(v);
+ const label=previewBackup?'Пример разбора':'Предварительная оценка';
+ const topicBlocks=[
+ ['Сильные стороны',facts(a.strengths,t=>t.block,['evidence','comment'])],
+ ['Что стоит подтянуть',facts(a.gaps,t=>t.block+' · '+t.priority+' приоритет',['evidence','why_it_matters'])],
+ ['Как совпали ощущения и результат',facts(a.calibration,t=>t.block+' · '+t.type,['comment'])]
+ ];
+ const milestones=st.phases.map((t,i)=>`<div class="stage"><span>${i+1}</span><div><h3>${esc(t.name)}</h3><small>${esc(t.when)}</small>${paragraphs(t.focus)}<p class="outcome">${icon('Check',18)}${esc(t.done_when)}</p></div></div>`).join('');
+ const scoreMap=[['secure','Закрепить',1,'CircleCheck'],['grow','Дорастить',0,'TrendingUp'],['later','Оставить на потом',2,'Clock']].map(([k,title,c,ic])=>m[k].length?`<div class="mapPart">${tile(ic,c)}<div><h3>${title}</h3>${facts(m[k],t=>t.what,['why'])}</div></div>`:'').join('');
+ return `<main class="report strategyReport">
+ ${previewBackup?'<div class="row toolbar sampleHead"><b>Пример · ЕГЭ по математике</b>'+button('leaveExample','К началу','link')+'</div>':'<div class="row toolbar">'+button('back',icon('ArrowLeft',18)+' Изменить ответы','link')+button('reset',icon('RotateCcw',17)+' Заново','link')+'</div>'}
+ <section class="panel overview"><div class="eyebrow">${s.grade} класс · ${esc(s.subject)} · ${s.mode}</div>
+ ${previewBackup?'<p>Вымышленная анкета. Цель — 80 баллов, на подготовку есть 4 часа в неделю.</p>':''}<h1>${esc(r.headline)}</h1>${paragraphs(r.intro)}
+ <div class="today">${tile('Footprints',0)}<div><h3>Первый шаг сегодня</h3>${paragraphs(r.first_step_today)}</div></div>
+ <div class="stats"><div><small>Твоя цель</small><strong>${hasGoal?score(s.goal):'Пока не выбрана'}</strong></div>
+ <div><small>До экзамена</small><strong>${r.meta.weeks_to_exam==null?'Дата неизвестна':r.meta.weeks_to_exam===0?'Меньше недели':r.meta.weeks_to_exam+' нед.'}</strong></div>
+ <div><small>Быстрая проверка</small><strong>${d.scoring.correct} из 2</strong></div><div><small>Пробник</small><strong>${record.completed?record.score+' из 6':'Без пробника'}</strong></div></div>
+ <small class="reportNote">${label} · ${esc(r.meta.data_basis)} · уверенность в оценке ${esc(r.meta.confidence)}</small>
+ ${fold('На чём основан разбор',paragraphs(`Твоя самооценка — «${d.scoring.self_assessment}».`,d.current_score!=null?'Результат последнего пробника с твоих слов — '+score(d.current_score)+'.':null,...r.meta.assumptions))}
+ </section>
+ <section class="panel"><h2>Что показала проверка</h2>${paragraphs(a.summary)}
+ <div id="chart">${chartView()}</div><p class="fine">Шкала навыков условная. Она не предсказывает оценку на экзамене.</p>
+ ${topicBlocks.map(([t,b],i)=>fold(t,b,i===2)).join('')}${review(d)}</section>
+ <section class="panel"><h2>Карта баллов</h2>${paragraphs(m.summary)}${scoreMap}
+ <div class="topicInfo"><small>Цель и время</small><h3>${esc(a.realism.label)}</h3>${paragraphs(a.realism.explanation)}</div></section>
+ <section class="panel"><h2>Твой путь к цели</h2>${paragraphs(st.core_idea)}
+ <div class="path">${milestones}</div>${fold('Как заниматься',facts(st.methods,t=>t.method,['how']),true)}${fold('Как совместить с текущей подготовкой',paragraphs(r.current_prep),true)}</section>
+ <section class="panel"><h2>Первые две недели</h2>${paragraphs(p.weekly_rhythm)}<div id="week">${weekView()}</div>
+ ${fold('Когда проверить результат',facts(p.checkpoints,t=>t.when,['what']),true)}</section>
+ <section class="panel" id="courses"><h2>${ff.courses.length?'Как поможет Фоксфорд':'Как продолжить самостоятельно'}</h2>
+ ${paragraphs(ff.fit)}${facts(ff.focus_modules,t=>[t.module,t.lessons].filter(Boolean).join(' · '),['closes'])}
+ ${paragraphs(ff.how_to_use,ff.honest_note)}
+ ${s.products.length?(ff.courses.length?'':'<h2 class="availableTitle">Занятия Фоксфорда</h2>')+productCards():button('library','Посмотреть каталог','secondary')}
+ ${productActions()}</section><section class="panel coach"><div class="portrait">${scene()}</div><div><h3>На что опереться</h3>${paragraphs(r.closing)}</div></section>
+ ${previewBackup?button('myDiagnosis','Пройти диагностику','primary startOwn'):'<p class="saved">'+icon('CheckCheck',18)+' План сохранён в этом браузере</p>'}</main>`;
+}
+
+
+</script><script>
+
+const statuses=['Анализируем твои ответы','Определяем сильные стороны','Находим точки роста','Составляем план подготовки','Подбираем подходящие курсы'];
+let requestNo=0;
+function finish(){
+ const d=diagnose(s);
+ s.report=examPath(s)?exampleReport(s,d):null;
+ s.checked={};selectedWeek=0;s.chosen=null;
+ s.products=matchingProducts(s);s.failed=false;s.step='result';activeTopic=0;
+ save();render();
+}
+function seeExample(){
+ if(s.step!=='home'||previewBackup)return;
+ previewBackup=s;
+ s={...fresh(),grade:11,mode:'ЕГЭ',subject:'Математика',track:'Профильная',level:2,
+    goal:80,current:56,hours:2,minutes:240,prep:[0],trial:'done',barriers:[0]};
+ Object.keys(BANK[s.subject]).forEach((k,i)=>s.confidence[k]=[4,1,2,3][i]);
+ for(const q of tasks(s))s.answers[q.index]=[0,2,6].includes(q.index)?(q.correct+1)%3:q.correct;
+ finish();
+}
+function leaveExample(begin=false){
+ if(!previewBackup)return;
+ s=begin?fresh():previewBackup;previewBackup=null;selectedWeek=0;activeTopic=0;prevPct=0;
+ if(begin)go('grade');else render();
+}
+function radar(topics){
+ const pt=(i,n)=>[160+Math.round(Math.sin(Math.PI*i/2)*n*1.04),149-Math.round(Math.cos(Math.PI*i/2)*n*1.04)];
+ const poly=fn=>topics.map((t,i)=>pt(i,fn(t)).join(',')).join(' ');
+ const target=topics[0].target;
+ return `<div class="radar"><svg viewBox="0 0 320 298" aria-label="Оценка по четырём темам">
+ ${[100,75,50,25].map(n=>`<polygon points="${poly(()=>n)}" stroke="#d6e0f0" fill="#f7faff"/>`).join('')}
+ <path stroke="#d6e0f0" d="M56 149H264M160 45V253"/>
+ ${target?`<polygon points="${poly(t=>t.target)}" stroke="#19ad87" stroke-dasharray="5 4" stroke-width="2.5" fill="#32d5ad21"/>`:''}
+ <polygon points="${poly(t=>t.value)}" stroke="#2464ff" stroke-width="3" fill="#2464ff35"/>
+ ${topics.map((t,i)=>{
+ const [x,y]=pt(i,t.value),[tx,ty]=[[160,23],[312,120],[160,280],[8,120]][i];
+ return `<g role="button" tabindex="0" aria-label="${t.name}" data-act="topic:${i}" class="axis">
+ <circle cx="${x}" cy="${y}" r="${i===activeTopic?7:5}" fill="#2464ff" stroke="white" stroke-width="2"/>
+ <text x="${tx}" y="${ty}" text-anchor="${i===1?'end':i===3?'start':'middle'}" font-size="12" font-weight="650" fill="${i===activeTopic?'#175afe':'#354362'}">${t.name}</text>
+ <polygon points="160,149 ${pt(i-.5,205)} ${pt(i+.5,205)}" fill="transparent"/></g>`;
+ }).join('')}</svg>
+ <div class="legend"><span>Сейчас</span>${target?'<span>Ориентир</span>':''}</div></div>`;
+}
+function topicInfo(topics){
+ const t=topics[activeTopic];
+ return `<div class="topicInfo"><div class="row"><strong>${t.name}</strong><b>${t.value} из 100</b></div>
+ <p>Самооценка — ${CONF[t.self/25-1].toLowerCase()}. ${t.count?'Верно '+t.correct+' из '+t.count+' решённых.':'Нет решённых заданий, пока учитываем только самооценку.'}</p>
+ <p>${t.correct<t.count?'Посмотри разбор ошибки и реши похожую задачу.':!t.count?'Проверь себя на одном задании без подсказок.':'Попробуй задание посложнее.'}</p></div>`;
+}
+function review(d){
+ return `<details><summary>Посмотреть разбор заданий ${icon('ChevronDown',18)}</summary>${[...d.scoring.answers,...d.trial_exam.answers].map((a,i)=>`<div class="review"><b>${i+1}. ${esc(a.question)}</b><p>${a.correct?'Верно':'Твой ответ'} — ${esc(a.answer??'пропуск')}</p>${a.correct?'':`<strong>Правильный ответ — ${esc(tasks(s)[i].options[tasks(s)[i].correct])}</strong>`}</div>`).join('')}</details>`;
+}
+function result(){
+ if(s.report&&examPath(s))return methodReport();
+ const d=diagnose(s),a=d.scoring,b=d.trial_exam,plan=planFor(s,d);
+ const score=v=>v===UNKNOWN?'Пока неизвестно':typeof v==='number'?s.mode+' · '+v:esc(v);
+ return `<main class="report"><div class="row toolbar">${button('back',icon('ArrowLeft',18)+' Изменить ответы','link')}${button('reset',icon('RotateCcw',17)+' Заново','link')}</div>
+ <div class="panel overview"><div class="eyebrow">${s.grade} класс · ${s.subject}</div>
+ <h1>Вот что мы узнали о твоей подготовке</h1>
+ <div class="stats"><div><small>Уровень · предварительно</small><strong>${a.level}</strong></div><div><small>Твоя цель</small><strong>${score(s.goal)}</strong></div>
+ <div><small>Короткая проверка</small><strong>${a.correct} из 2</strong></div><div><small>Пробник</small><strong>${b.completed?b.score+' из 6':'Без пробника'}</strong></div></div>
+ <p>Твоя самооценка — «${a.self_assessment}». ${d.current_score==null?'':'Текущий результат с твоих слов — '+score(s.current)+'.'}</p>
+ <div class="chartGrid"><div>${radar(a.topics)}</div><div><h3>Навыки по темам</h3><p>Нажми на тему на диаграмме, чтобы открыть разбор.</p>${topicInfo(a.topics)}</div></div>
+ <div class="strengths">${[['CircleCheck',1,'Сильные стороны',a.strong_topics.join(', ')||'Нужно больше решённых заданий'],['Target',3,'Точки роста',a.weak_topics.join(', ')||'Закрепляй знания на сложных примерах']].map(([ic,c,t,k])=>`<div>${tile(ic,c)}<div><b>${t}</b><p>${k}</p></div></div>`).join('')}</div>
+ <details><summary>Как мы оценили уровень ${icon('ChevronDown',18)}</summary><p>Это предварительный индекс, а не прогноз баллов. У каждого решённого задания двойной вес по сравнению с самооценкой. Верный ответ даёт 100, ошибка — 0. Пропуски не входят в индекс. Среднее по темам задаёт уровень — от 45 базовый, от 70 уверенный, от 90 продвинутый.</p><p>${a.topics[0].target?'Пунктир — учебный ориентир '+a.topics[0].target+' из 100 на каждой оси. Это условная планка для твоей цели, а не официальный норматив.':'Цель пока не выбрана, поэтому показан только текущий уровень.'}</p></details>${review(d)}</div>
+ <section class="panel coach"><div class="portrait">${scene()}</div><div><h2>С чего начать</h2><p>${plan.advice}</p><p>${plan.time}</p></div></section>
+ <section class="panel"><h2>Твой путь к цели</h2><div class="path">${plan.stages.map(([title,body,out],i)=>`<div class="stage"><span>${i+1}</span><div><h3>${title}</h3><p>${body}</p><small>${icon('Clock',15)} ${plan.load}</small><p class="outcome">${icon('Check',18)} ${out}</p></div></div>`).join('')}</div></section>
+ <section class="panel" id="courses"><h2>Вот что поможет тебе прийти к цели</h2>${productCards()}
+ ${productActions()}</section>
+ <p class="saved">${icon('CheckCheck',18)} План сохранён ${CONFIG.demo?'в этом браузере':'в приложении'}</p></main>`;
+}
+function openLink(url){
+ if(!url||!/^https:\/\//i.test(url))return toast('Ссылка недоступна.');
+ if(telegram)tg.openLink(url);else window.open(url,'_blank','noopener,noreferrer');
+}
+function cart(){
+ const p=s.products[s.products.length===1?0:s.chosen];if(!p)return;
+ eventLog('checkout',p.id);
+
+ popup('Твоя корзина',`<div class="offer">${tile('ShoppingBag',1)}<div><b>${esc(p.title)}</b><small>1 позиция · Демо</small></div></div>${tip('Это предварительный просмотр. Перейди на страницу занятия, чтобы уточнить условия.')}`,button('detail:'+s.products.indexOf(p),'На страницу занятия '+icon('ArrowUpRight',17))+button('close','К рекомендациям','secondary'));
+}
+function consult(){
+ if(s.sent)return;
+ popup('Обсудить план с экспертом',`${CONFIG.demo?tip('Тестовая форма. Укажи вымышленное имя и test@example.org. Контакты не отправятся.'):''}
+ <form id="lead" autocomplete="off"><label>Имя<input name="name" required maxlength="70" pattern=".*\\S.*" value="" autocomplete="off" placeholder="Как к тебе обращаться?"></label>
+ <label>Телефон или почта<input name="contact" required maxlength="120" placeholder="+7 900 000-00-00"></label>
+ <label class="agree"><input type="checkbox" required>Для проверки использую вымышленные данные.</label>
+ <div id="formError" role="alert"></div><button class="primary" type="submit">Проверить форму</button></form>`);
+}
+async function submitLead(e){
+ e.preventDefault();if(pending||s.sent)return;
+ const f=e.target,data=new FormData(f),contact=data.get('contact').trim(),name=data.get('name').trim(),error=f.querySelector('#formError');
+ if(!name||!(/^\+?\d{10,15}$/.test(contact.replace(/[ ()-]/g,''))||/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact))){
+ error.textContent='Укажи имя и проверь телефон или почту.';return;
+ }
+ pending=true;f.querySelector('button').disabled=true;
+ try{
+ s.sent=true;save();render();
+ if(CONFIG.demo)eventLog('lead_sent');
+ popup(CONFIG.demo?'Форма проверена':'Заявка отправлена',`<p>${CONFIG.demo?'Демонстрация завершена. Контакты не отправлены.':'Эксперт свяжется с тобой по указанному контакту.'}</p>`,button('close','Вернуться к плану'));
+ }catch{error.textContent='Отправку не удалось подтвердить. Попробуй ещё раз.';f.querySelector('button').disabled=false}
+ finally{pending=false}
+}
+
+
+</script><script>
+
+function render(stay=false){
+ const step=s.step;
+ const focused=stay?document.activeElement?.dataset?.act:null;
+ const body=step==='home'?home():step==='result'?result():step==='loading'?`<main class="panel loading"><div class="spinner"></div><h2 id="status">${statuses[0]}</h2></main>`:wizard();
+ if(!stay)window.scrollTo(0,0);
+ root.className=(stay?'still ':'')+step;
+ root.innerHTML=head()+body;
+ if(focused)root.querySelector('[data-act="'+focused+'"]')?.focus({preventScroll:true});
+ if(telegram&&tg.isVersionAtLeast('6.1')){if(step==='home')tg.BackButton.hide();else tg.BackButton.show()}
+}
+function go(next){s.step=next;save();render()}
+const clock=()=>{const left=Math.max(0,Math.ceil((s.deadline-Date.now())/1000));return String(Math.floor(left/60)).padStart(2,'0')+':'+String(left%60).padStart(2,'0')};
+function tick(){
+ if(s.trial!=='running')return;
+ if(Date.now()>=s.deadline){
+   modal.close();completeTrial(true);return;
+ }
+ const timer=document.querySelector('#timer');if(timer)timer.textContent=clock();
+}
+function completeTrial(expired=false){
+ s.trial='done';eventLog('trial_finished');if(s.step==='trial')go('hours');else{save();render(true)}
+ toast(expired?'Время вышло. Ответы сохранены.':'Пробник завершён. Ответы сохранены.');
+}
+function trialNext(){
+ if(s.cursor<7){s.cursor++;go('trial');return}
+ const left=tasks(s).slice(2).filter(t=>s.answers[t.index]==null);
+ if(!left.length)return completeTrial();
+ popup('Завершить пробник?',`<p>Заданий без ответа — ${left.length}. Можно вернуться к ним, пока время не вышло.</p>`,button('complete','Завершить пробник')+button('jump:'+left[0].index,'К пропущенным','secondary'));
+}
+function back(){
+ if(modal.open)return dismiss();
+ if(previewBackup)return leaveExample();
+ if(s.step==='home')return;
+ if(s.step==='loading'){requestNo++;return go('prep')}
+ if(s.step==='result')return go('prep');
+ if(s.step==='trial'){if(s.cursor===2)return go('offer');s.cursor--;return go('trial')}
+ go(steps[steps.indexOf(s.step)-1]||'home');
+}
+function next(){
+ if(s.step==='prep')return finish();
+ if(s.step==='hours'&&examPath(s)&&!validTime())return;
+ if(s.step==='offer'){
+ if(s.trial==='done')return go('hours');
+ if(s.trial!=='running'){s.deadline=Date.now()+CONFIG.trialMinutes*60000;s.trial='running';s.cursor=2;eventLog('trial_started')}
+ return go('trial');
+ }
+ if(s.step==='trial')return trialNext();
+ if(s.mode==='ЕГЭ'&&!isBasic(s)&&['current','goal'].includes(s.step)&&s[s.step]==null)s[s.step]=s.step==='goal'?80:50;
+ go(steps[steps.indexOf(s.step)+1]);
+}
+function act(action){
+ if(pending)return;
+ if(s.trial==='running'&&s.deadline<=Date.now()){tick();return}
+ const [key,v,w]=action.split(':'),k=+v;
+ haptic();
+ switch(key){
+ case 'start':eventLog('diagnosis_started');return go('grade');
+ case 'back':return back();
+ case 'close':return dismiss();
+ case 'help':return help();
+ case 'reset':return popup('Начать заново?','<p>Текущие ответы и план будут удалены с этого устройства. Вернуть их не получится.</p>',button('confirmReset','Начать заново')+button('close','Отмена','secondary'));
+ case 'confirmReset':previewBackup=null;requestNo++;dismiss();s=fresh();prevPct=0;return go('home');
+ case 'next':return next();
+ case 'grade':case 'subject':{
+ const value=key==='grade'?k:available(s.grade,s.mode)[k];
+ if(s[key]!==value&&Object.keys(s.answers).length){
+ return popup('Изменить выбор?','<p>Задания изменятся. Прежние ответы на них и пробник будут сброшены. Время на подготовку и способы занятий сохранятся.</p>',button('replace:'+key+':'+k,'Изменить')+button('close','Отмена','secondary'));
+ }
+ change(s,key,value);break;
+ }
+ case 'replace':dismiss();change(s,v,v==='grade'?+w:available(s.grade,s.mode)[+w]);break;
+ case 'library':return openCatalog();
+ case 'catalogLink':return openLink('https://foxford.ru/catalog?from=menu');
+ case 'visit':return visitCourse(k);
+ case 'track':change(s,'track',k?'Базовая':'Профильная');break;
+ case 'pass':s.goal='Просто сдать';break;
+ case 'barrier':{
+ const a=s.barriers||[];s.barriers=a.includes(k)?a.filter(i=>i!==k):[...a,k];break;
+ }
+ case 'budget':s.minutes=k;break;
+ case 'choose':
+ if(v==='hours'&&s.hours!==+w)s.minutes=null;
+ if(v==='answer')s.answers[s.step==='trial'?s.cursor:s.step==='quick1'?0:1]=+w;
+ else if(v==='mode')change(s,v,MODES(s.grade)[+w]);
+ else if(v==='school')s.goal=SCHOOL[+w];
+ else s[v]=+w;
+ break;
+ case 'conf':s.confidence[Object.keys(BANK[s.subject])[k]]=+w;break;
+ case 'value':s[v]=+w;break;
+ case 'unknown':s[v]=UNKNOWN;break;
+ case 'adjust':s[v]=Math.max(0,Math.min(100,(typeof s[v]==='number'?s[v]:v==='goal'?80:50)+Number(w)));break;
+ case 'without':
+ if(s.trial==='running')return popup('Продолжить без пробника?','<p>Ответы пробника не войдут в результат. Короткая проверка сохранится.</p>',button('discard','Продолжить без пробника')+button('close','Отмена','secondary'));
+ return go('hours');
+ case 'discard':dismiss();s.trial='idle';for(let i=2;i<8;i++)delete s.answers[i];return go('hours');
+ case 'jump':dismiss();s.cursor=k;return go('trial');
+ case 'skip':delete s.answers[s.cursor];save();return trialNext();
+ case 'complete':dismiss();return completeTrial();
+ case 'prep':togglePrep(s,k);break;
+ case 'topic':activeTopic=k;refreshChart();return;
+ case 'week':selectedWeek=k;refreshWeek();return;
+ case 'session':toggleSession(v);return;
+ case 'pick':{
+ s.chosen=k;save();render(true);
+
+ return;
+ }
+ case 'detail':return openProduct(k);
+ case 'example':return seeExample();
+ case 'leaveExample':return leaveExample();
+ case 'myDiagnosis':return leaveExample(true);
+ case 'retry':return finish();
+ case 'cart':return cart();
+ case 'consult':return consult();
+ }
+ save();render(true);
+}
+document.addEventListener('click',e=>{const target=e.target.closest('[data-act]');if(target&&!target.disabled)act(target.dataset.act);else if(e.target===modal)dismiss()});
+document.addEventListener('keydown',e=>{if(e.target.matches('g[data-act]')&&['Enter',' '].includes(e.key)){e.preventDefault();act(e.target.dataset.act)}});
+document.addEventListener('input',e=>{
+ const el=e.target,key=el.dataset.score;
+ if(el.dataset.browse){browseFilter[el.dataset.browse]=el.value;return refreshCatalog()}
+ if(el.id==='examDate'||el.id==='weeklyBudget'){
+  if(el.dataset.browse){browseFilter[el.dataset.browse]=el.value;return refreshCatalog()}
+ if(el.id==='examDate')s.examDate=el.value||null;
+  else s.minutes=el.value===''?null:Number(el.value);
+  save();return;
+ }
+ if(!key)return;
+ s[key]=+el.value;el.style.setProperty('--fill',el.value+'%');
+ document.querySelector('.score').textContent=el.value;
+ root.querySelector('.actions .primary').textContent='Продолжить';
+ document.querySelector('.score').dataset.act='value:'+key+':'+el.value;
+ root.querySelectorAll('.chip,.option').forEach(b=>{
+  b.classList.toggle('selected',b.dataset.act==='value:'+key+':'+el.value);
+  if(b.classList.contains('option')){b.setAttribute('aria-pressed','false');b.querySelector('.mark').innerHTML=''}
+ });
+ const delta=root.querySelector('.delta');if(delta){delta.hidden=false;document.querySelector('#desired').textContent=el.value}
+ save();
+});
+modal.addEventListener('submit',submitLead);
+modal.addEventListener('cancel',e=>{if(pending)e.preventDefault()});
+let idleSent=false;
+function leaving(){
+ if(!idleSent&&steps.concat('trial','loading').includes(s.step)){idleSent=true;eventLog('diagnosis_incomplete')}
+}
+window.addEventListener('pagehide',leaving);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)leaving();else{idleSent=false;tick()}});
+async function start(){
+ if(telegram){
+ tg.ready();tg.expand();
+ if(tg.isVersionAtLeast('6.1'))tg.BackButton.onClick(back);
+ }
+ let local;
+ try{local=JSON.parse(localStorage.getItem(storageKey))}catch{}
+ if(local?.version===1){
+ s=local;
+ if(s.grade&&(!CONFIG.grades.includes(s.grade)||!MODES(s.grade).includes(s.mode))){
+   s.grade=null;s.mode=null;s.subject=null;s.step='grade';s.trial='idle';
+ }else if(s.subject&&!available(s.grade,s.mode).includes(s.subject)){
+   change(s,'subject',null);s.step='subject';
+ }
+ }
+ if(s.step==='result'&&examPath(s)&&!s.report){
+   s.report=exampleReport(s,diagnose(s));s.checked={};s.failed=!CONFIG.demo;
+ }
+ if(s.step==='result'){
+  const chosenId=s.products?.[s.chosen]?.id;
+  s.products=matchingProducts(s);
+  const idx=s.products.findIndex(p=>p.id===chosenId);s.chosen=idx>=0?idx:null;
+ }
+ if(s.step==='loading')finish();else render();
+ tick();setInterval(tick,500);
+}
+start();
+
+
+</script>
+</body></html>
